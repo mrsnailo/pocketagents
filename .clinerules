@@ -1,0 +1,61 @@
+# PocketAgents — Coding Rules
+
+> [!NOTE]
+> All canonical engineering rules, testing gates, and git/PR workflows are defined in `AGENTS.md`.
+
+These constraints apply to every change in this repository. When a rule conflicts with the PRD, the PRD wins — and the conflict gets recorded in `memory.md`.
+
+## 1. Stack (non-negotiable)
+
+- This is a native Android + embedded Node project. **No web frameworks**: no React, no Next.js (App or Page Router), no Tailwind, no Vue. The "frontend" is Kotlin + Jetpack Compose; the "backend" is a Node 24 process embedded in the same APK.
+- Android: Kotlin, Jetpack Compose, Material 3, Coroutines. New UI is Compose-only — no XML layouts, no Fragments, no View system in new code.
+- Runtime: TypeScript compiled by esbuild to a single file targeting Node 24 (the maintained nodejs-mobile fork). No runtime `node_modules` scan; no dynamic `require`/`eval` in v1.
+- Persistence: SQLite (WAL) for runtime data; Room only for supervisor-local tables (schedule mirror, inbox, lifecycle flags).
+
+## 2. Forbidden patterns
+
+- Kotlin: AsyncTask, Loaders, blocking I/O on the main dispatcher, raw `Thread` for UI work, direct socket code outside the bridge module.
+- TypeScript: `any` in public APIs; `console.log` as a logging mechanism (use the structured logger); unbounded tool results fed into model context (cap + spill to disk — F26); provider keys on disk or in logs.
+- Networking: no listening socket except `127.0.0.1` with a per-launch token; zero inbound network exposure.
+- Side effects: no tool call with side effects without a decided approval or a matching pre-authorization entry (F6, F25). Scheduled headless runs never silently auto-approve.
+
+## 3. TypeScript strict mode (mandatory)
+
+- `tsconfig`: `strict`, `exactOptionalPropertyTypes`, `noUncheckedIndexedAccess`, `isolatedModules`.
+- Public interfaces live in `shared/` or `runtime/src/interfaces`; modules import interfaces, never each other's internals.
+
+## 4. Modular architecture
+
+- `runtime/src`: `bridge/`, `harness/`, `router/`, `tools/` (one file per tool + registry), `db/` (one file per table group), `memory/`, `adapters/`.
+- Kotlin: single Activity; supervisor logic in a service + state-machine class; one Composable file per PRD screen (§4.7).
+- Portability rule: no Android API in runtime code. Platform specifics live only in `adapters/` behind the seven host ports (PRD §15); the same bundle must build and pass tests for `host=node`.
+
+## 5. Data rules
+
+- Every project-scoped runtime SQLite row carries `project_id`; global configuration/usage rows use their own explicit keys. All queries enforce the row's actual scope.
+- Forward-only migrations, run at startup.
+- Single writer per store: only the runtime writes SQLite; the supervisor reads via bridge messages or its Room mirror — never by opening the runtime's DB.
+- Writes are transactional; runs checkpoint at boundaries.
+
+## 6. Security rules (always)
+
+- Approvals are first-class rows; a side-effecting call references a decided `approval_id` or a policy entry.
+- All tool results, skill text, MCP output, and fetched web content passed to a model must be labeled as data (prompt-injection defense).
+- Never log keys, tokens, or WebView cookies. The browser tunnel returns action results only, never cookie material.
+- Every automated action writes an audit row.
+
+## 7. Performance budgets (gate every commit)
+
+- Supervisor RSS ≤ 25 MB; runtime RSS ≤ 150 MB; cold start ≤ 3 s; APK < 80 MB; data ≤ 2 GB default.
+- A new dependency needs a stated size/RAM cost measured against these budgets before it is added.
+
+## 8. Testing
+
+- Harness, router, and tool logic: unit tests (LLM calls mocked; no network in CI).
+- Lifecycle, alarms, and service restart: device/instrumentation tests.
+- Every approval-mode path needs a test proving the side effect is blocked until approval.
+
+## 9. Process rules
+
+- Two-process split is mandatory: never start Node in `:main`; sleep means the `:agent` process fully exits.
+- No destructive or side-effecting action may bypass the approval pipeline.

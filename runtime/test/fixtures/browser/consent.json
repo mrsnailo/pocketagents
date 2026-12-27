@@ -1,0 +1,176 @@
+{
+ "before": {
+  "ok": true,
+  "snapshotId": "s1",
+  "url": "https://fixtures.example/consent",
+  "title": "Morning Brief",
+  "authWall": false,
+  "elements": [
+   {
+    "ref": "e1",
+    "role": "button",
+    "name": "Accept all",
+    "inViewport": true
+   },
+   {
+    "ref": "e2",
+    "role": "button",
+    "name": "Reject all",
+    "inViewport": true
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "c": "main"
+   },
+   {
+    "d": 1,
+    "t": "Morning Brief",
+    "h": 1
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Harbour bridge reopens after repairs",
+     "why": "covered by dialog \"Cookie choices\"",
+     "href": "https://fixtures.example/story/harbour-bridge"
+    }
+   },
+   {
+    "d": 1,
+    "t": "The crossing closed in March. See the timeline of the works and what changes for cyclists from Monday."
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "button",
+     "name": "Load more stories",
+     "why": "covered by dialog \"Cookie choices\""
+    }
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Tomorrow's edition",
+     "why": "ignores taps",
+     "href": "https://fixtures.example/preview/tomorrow"
+    }
+   },
+   {
+    "d": 0,
+    "c": "dialog",
+    "n": "Cookie choices"
+   },
+   {
+    "d": 1,
+    "t": "We value your privacy",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "t": "We use cookies to measure readership."
+   },
+   {
+    "d": 1,
+    "e": "e1"
+   },
+   {
+    "d": 1,
+    "e": "e2"
+   }
+  ],
+  "notices": [],
+  "frames": [],
+  "page": {
+   "scrollY": 0,
+   "viewportHeight": 828,
+   "height": 828,
+   "dialogs": [
+    "dialog \"Cookie choices\""
+   ]
+  },
+  "truncated": {
+   "elements": 0,
+   "tree": false
+  }
+ },
+ "after": {
+  "ok": true,
+  "snapshotId": "s2",
+  "url": "https://fixtures.example/consent",
+  "title": "Morning Brief",
+  "authWall": false,
+  "elements": [
+   {
+    "ref": "e3",
+    "role": "link",
+    "name": "Harbour bridge reopens after repairs",
+    "inViewport": true,
+    "href": "https://fixtures.example/story/harbour-bridge"
+   },
+   {
+    "ref": "e4",
+    "role": "link",
+    "name": "See the timeline",
+    "inViewport": true,
+    "href": "https://fixtures.example/story/harbour-bridge#timeline"
+   },
+   {
+    "ref": "e5",
+    "role": "button",
+    "name": "Load more stories",
+    "inViewport": true
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "c": "main"
+   },
+   {
+    "d": 1,
+    "t": "Morning Brief",
+    "h": 1
+   },
+   {
+    "d": 1,
+    "e": "e3"
+   },
+   {
+    "d": 1,
+    "t": "The crossing closed in March. [e4: See the timeline] of the works and what changes for cyclists from Monday.",
+    "r": [
+     "e4"
+    ]
+   },
+   {
+    "d": 1,
+    "e": "e5"
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Tomorrow's edition",
+     "why": "ignores taps",
+     "href": "https://fixtures.example/preview/tomorrow"
+    }
+   }
+  ],
+  "notices": [],
+  "frames": [],
+  "page": {
+   "scrollY": 0,
+   "viewportHeight": 828,
+   "height": 828,
+   "dialogs": []
+  },
+  "truncated": {
+   "elements": 0,
+   "tree": false
+  }
+ }
+}

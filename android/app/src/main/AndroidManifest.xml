@@ -1,0 +1,194 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Settings › Connections › Calendar: agents read the phone calendar; changes ask first. -->
+    <uses-permission android:name="android.permission.READ_CALENDAR" />
+    <uses-permission android:name="android.permission.WRITE_CALENDAR" />
+    <!-- Remote access over Wi-Fi: find the Wi-Fi address and notice network changes. -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+    <!-- R4 background agents: keep the CPU on while an agent works unattended, and re-arm
+         schedule alarms after a reboot. -->
+    <uses-permission android:name="android.permission.WAKE_LOCK" />
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+    <!-- Schedules screen: "Let schedules run on time" asks to leave battery optimisation. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    <!-- Termux RUN_COMMAND intent permission — required for ToolHost intent transport fallback.
+         Termux must also have its RUN_COMMAND allow-external-apps setting enabled by the user. -->
+    <uses-permission android:name="com.termux.permission.RUN_COMMAND" />
+    <!-- Android 11+ package visibility: without these the speech-recognizer lookup always
+         fails and the composer mic never shows, even on phones that have a recognizer. -->
+    <queries>
+        <intent>
+            <action android:name="android.speech.action.RECOGNIZE_SPEECH" />
+        </intent>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+    <application
+        android:networkSecurityConfig="@xml/network_security_config"
+        android:allowBackup="false"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:label="PocketAgents"
+        android:theme="@style/Theme.PocketAgents">
+        <activity
+            android:name=".MainActivity"
+            android:launchMode="singleTask"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+            <!-- OAuth redirect deep link for MCP server sign-in (R8b). The runtime
+                 builds the authorization URL and the system browser returns here. -->
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="pocketagents" android:host="mcp" android:path="/oauth/callback" />
+            </intent-filter>
+            <!-- Share target (R1b): text, a link or files from another app go to a chat's
+                 composer. singleTask keeps one app instance, so a share lands in the running
+                 app instead of a second copy inside the sharing app's task. -->
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+            <intent-filter>
+                <action android:name="android.intent.action.SEND_MULTIPLE" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="*/*" />
+            </intent-filter>
+        </activity>
+        <!-- Live view of a browser task (B8 §6.1). Runs in :browser beside the WebView
+             host so the task's WebView is re-parented, never reloaded. Approved
+             single-Activity exception scoped to the browser (B4). -->
+        <activity
+            android:name=".browser.BrowserActivity"
+            android:process=":browser"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:windowSoftInputMode="adjustResize"
+            android:configChanges="orientation|screenSize|smallestScreenSize|screenLayout|keyboard|keyboardHidden|navigation">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="pocketagents" android:host="browser" />
+            </intent-filter>
+        </activity>
+        <!-- Writing assist sheet over the app the owner is typing in: second single-Activity
+             exception (like BrowserActivity), owner-approved 2026-11-10. Not exported; reached
+             through the selection-menu alias below or from WritingAssistService. -->
+        <activity
+            android:name=".assist.AssistActivity"
+            android:theme="@style/Theme.PocketAgents.Assist"
+            android:exported="false"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:windowSoftInputMode="adjustResize" />
+        <!-- "PocketAgents" in every app's text selection menu. Disabled until Settings ›
+             Writing assist is on (WritingAssistPrefs.syncMenuComponent). -->
+        <activity-alias
+            android:name=".assist.ProcessTextAlias"
+            android:targetActivity=".assist.AssistActivity"
+            android:label="@string/writing_assist_label"
+            android:enabled="false"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.PROCESS_TEXT" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+        </activity-alias>
+        <!-- Writing assist floating button (opt-in; Settings › Writing assist explains it first). -->
+        <service
+            android:name=".assist.WritingAssistService"
+            android:label="@string/writing_assist_service_name"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/writing_assist_service" />
+        </service>
+        <service
+            android:name=".supervisor.SupervisorService"
+            android:process=":main"
+            android:foregroundServiceType="specialUse"
+            android:exported="false">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Continuous on-device agent supervision and lifecycle management" />
+        </service>
+        <!-- R4: foreground only while an agent works unattended (scheduled run, a turn that
+             outlives the app); the supervisor switches it on and off. -->
+        <service
+            android:name=".agent.AgentService"
+            android:process=":agent"
+            android:foregroundServiceType="specialUse"
+            android:exported="false">
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Runs the on-device agent while it completes a scheduled or started task" />
+        </service>
+        <!-- WebView host for agent browsing. Own process keeps page memory out of
+             the :main supervisor budget; exits when the supervisor unbinds. -->
+        <service
+            android:name=".browser.BrowserHostService"
+            android:process=":browser"
+            android:exported="false" />
+        <receiver
+            android:name=".scheduler.AlarmReceiver"
+            android:process=":main"
+            android:exported="false" />
+        <!-- R4: Android drops alarms on reboot; re-arm from the supervisor's schedule mirror. -->
+        <receiver
+            android:name=".scheduler.BootReceiver"
+            android:process=":main"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.BOOT_COMPLETED" />
+                <action android:name="android.intent.action.MY_PACKAGE_REPLACED" />
+                <action android:name="android.intent.action.TIME_SET" />
+                <action android:name="android.intent.action.TIMEZONE_CHANGED" />
+            </intent-filter>
+        </receiver>
+        <receiver
+            android:name=".supervisor.NotificationActionReceiver"
+            android:exported="false" />
+        <!-- R4 quick-task widget. -->
+        <receiver
+            android:name=".widget.QuickTaskWidget"
+            android:label="@string/quick_task_widget_label"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/quick_task_widget" />
+        </receiver>
+        <!-- Shares a project file with another app (R1b): only the app cache's shared/ folder. -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.files"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+</manifest>

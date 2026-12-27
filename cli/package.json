@@ -1,0 +1,28 @@
+{
+  "name": "@pocketagents/cli",
+  "version": "0.11.0",
+  "description": "pa — configure and chat with your PocketAgents phone from a computer (USB or the same Wi-Fi network).",
+  "type": "module",
+  "bin": { "pa": "dist/pa.js" },
+  "files": ["dist/pa.js", "README.md"],
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --platform=node --target=node24 --format=esm --banner:js=\"#!/usr/bin/env node\nimport { createRequire } from 'node:module'; const require = createRequire(import.meta.url);\" --outfile=dist/pa.js",
+    "test": "node --import tsx --test 'test/**/*.test.ts'",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@noble/curves": "^1.9.7",
+    "multicast-dns": "^7.2.5",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}

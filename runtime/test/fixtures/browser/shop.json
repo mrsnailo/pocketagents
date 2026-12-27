@@ -1,0 +1,709 @@
+{
+ "before": {
+  "ok": true,
+  "snapshotId": "s1",
+  "url": "https://fixtures.example/shop",
+  "title": "Field Notes Supply — Notebooks",
+  "authWall": false,
+  "elements": [
+   {
+    "ref": "e1",
+    "role": "link",
+    "name": "Field Notes Supply home",
+    "inViewport": true,
+    "href": "https://fixtures.example/"
+   },
+   {
+    "ref": "e2",
+    "role": "link",
+    "name": "Notebooks",
+    "inViewport": true,
+    "href": "https://fixtures.example/notebooks"
+   },
+   {
+    "ref": "e3",
+    "role": "link",
+    "name": "Pens",
+    "inViewport": true,
+    "href": "https://fixtures.example/pens"
+   },
+   {
+    "ref": "e4",
+    "role": "link",
+    "name": "Sale",
+    "inViewport": true,
+    "href": "https://fixtures.example/sale"
+   },
+   {
+    "ref": "e5",
+    "role": "link",
+    "name": "Cart (0)",
+    "inViewport": true,
+    "href": "https://fixtures.example/cart"
+   },
+   {
+    "ref": "e6",
+    "role": "searchbox",
+    "name": "Search products",
+    "inViewport": true
+   },
+   {
+    "ref": "e7",
+    "role": "button",
+    "name": "Search",
+    "inViewport": true,
+    "risk": "commit"
+   },
+   {
+    "ref": "e8",
+    "role": "link",
+    "name": "the paper we use",
+    "inViewport": true,
+    "href": "https://fixtures.example/about/paper"
+   },
+   {
+    "ref": "e9",
+    "role": "link",
+    "name": "30-day returns policy",
+    "inViewport": true,
+    "href": "https://fixtures.example/about/returns"
+   },
+   {
+    "ref": "e10",
+    "role": "link",
+    "name": "Pocket Dot Grid",
+    "inViewport": true,
+    "href": "https://fixtures.example/p/pocket-dot"
+   },
+   {
+    "ref": "e11",
+    "role": "button",
+    "name": "Add to cart",
+    "inViewport": true
+   },
+   {
+    "ref": "e12",
+    "role": "link",
+    "name": "Field Ruled",
+    "inViewport": true,
+    "href": "https://fixtures.example/p/field-ruled"
+   },
+   {
+    "ref": "e13",
+    "role": "button",
+    "name": "Add to cart",
+    "inViewport": true
+   },
+   {
+    "ref": "e14",
+    "role": "link",
+    "name": "Studio Blank",
+    "inViewport": true,
+    "href": "https://fixtures.example/p/studio-blank"
+   },
+   {
+    "ref": "e23",
+    "role": "clickable",
+    "name": "Build a gift set",
+    "inViewport": true
+   },
+   {
+    "ref": "e15",
+    "role": "link",
+    "name": "Get a quote",
+    "inViewport": false,
+    "href": "https://fixtures.example/shipping/quote"
+   },
+   {
+    "ref": "e16",
+    "role": "textbox",
+    "name": "Email address",
+    "inViewport": false
+   },
+   {
+    "ref": "e17",
+    "role": "checkbox",
+    "name": "Weekly digest",
+    "inViewport": false,
+    "checked": true
+   },
+   {
+    "ref": "e18",
+    "role": "combobox",
+    "name": "Topic",
+    "inViewport": false,
+    "value": "New products",
+    "options": [
+     "New products",
+     "Sales",
+     "Workshops"
+    ]
+   },
+   {
+    "ref": "e19",
+    "role": "button",
+    "name": "Subscribe",
+    "inViewport": false,
+    "risk": "commit"
+   },
+   {
+    "ref": "e20",
+    "role": "link",
+    "name": "Privacy",
+    "inViewport": false,
+    "href": "https://fixtures.example/privacy"
+   },
+   {
+    "ref": "e21",
+    "role": "link",
+    "name": "Terms",
+    "inViewport": false,
+    "href": "https://fixtures.example/terms"
+   },
+   {
+    "ref": "e22",
+    "role": "link",
+    "name": "Follow us",
+    "inViewport": false,
+    "href": "https://social.example.org/fieldnotes"
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "c": "banner"
+   },
+   {
+    "d": 1,
+    "e": "e1"
+   },
+   {
+    "d": 1,
+    "c": "navigation",
+    "n": "Primary"
+   },
+   {
+    "d": 2,
+    "e": "e2"
+   },
+   {
+    "d": 2,
+    "e": "e3"
+   },
+   {
+    "d": 2,
+    "e": "e4"
+   },
+   {
+    "d": 2,
+    "e": "e5"
+   },
+   {
+    "d": 1,
+    "c": "search"
+   },
+   {
+    "d": 2,
+    "e": "e6"
+   },
+   {
+    "d": 2,
+    "e": "e7"
+   },
+   {
+    "d": 0,
+    "c": "main"
+   },
+   {
+    "d": 1,
+    "t": "Notebooks",
+    "h": 1
+   },
+   {
+    "d": 1,
+    "t": "Every notebook is stitched by hand in small batches. Read about [e8: the paper we use] and our [e9: 30-day returns policy] before you order; orders above $40 ship free.",
+    "r": [
+     "e8",
+     "e9"
+    ]
+   },
+   {
+    "d": 1,
+    "t": "Popular this week",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "c": "list"
+   },
+   {
+    "d": 2,
+    "e": "e10",
+    "h": 3
+   },
+   {
+    "d": 2,
+    "t": "48 pages · A6 $9.00"
+   },
+   {
+    "d": 2,
+    "e": "e11"
+   },
+   {
+    "d": 2,
+    "e": "e12",
+    "h": 3
+   },
+   {
+    "d": 2,
+    "t": "64 pages · A5 $12.50"
+   },
+   {
+    "d": 2,
+    "e": "e13"
+   },
+   {
+    "d": 2,
+    "e": "e14",
+    "h": 3
+   },
+   {
+    "d": 2,
+    "t": "120 pages · B5 $18.00"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "button",
+     "name": "Sold out",
+     "why": "disabled"
+    }
+   },
+   {
+    "d": 1,
+    "e": "e23"
+   },
+   {
+    "d": 1,
+    "t": "Shipping rates",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "c": "table",
+    "n": "Rates by region"
+   },
+   {
+    "d": 2,
+    "t": "Region | Standard | Express"
+   },
+   {
+    "d": 2,
+    "t": "Domestic | $4.00 | $9.00"
+   },
+   {
+    "d": 2,
+    "t": "Europe | $11.00 | $24.00"
+   },
+   {
+    "d": 2,
+    "t": "Rest of world | $15.00 | [e15: Get a quote]",
+    "r": [
+     "e15"
+    ]
+   },
+   {
+    "d": 1,
+    "t": "Newsletter",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "c": "form",
+    "n": "Newsletter"
+   },
+   {
+    "d": 2,
+    "e": "e16"
+   },
+   {
+    "d": 2,
+    "e": "e17"
+   },
+   {
+    "d": 2,
+    "e": "e18"
+   },
+   {
+    "d": 2,
+    "e": "e19"
+   },
+   {
+    "d": 0,
+    "c": "contentinfo"
+   },
+   {
+    "d": 1,
+    "e": "e20"
+   },
+   {
+    "d": 1,
+    "e": "e21"
+   },
+   {
+    "d": 1,
+    "e": "e22"
+   },
+   {
+    "d": 1,
+    "t": "© 2026 Field Notes Supply. All prices in USD."
+   }
+  ],
+  "notices": [],
+  "frames": [],
+  "page": {
+   "scrollY": 0,
+   "viewportHeight": 828,
+   "height": 1148,
+   "dialogs": []
+  },
+  "truncated": {
+   "elements": 0,
+   "tree": false
+  }
+ },
+ "after": {
+  "ok": true,
+  "snapshotId": "s2",
+  "url": "https://fixtures.example/shop",
+  "title": "Field Notes Supply — Notebooks",
+  "authWall": false,
+  "elements": [
+   {
+    "ref": "e24",
+    "role": "button",
+    "name": "Keep shopping",
+    "inViewport": true
+   },
+   {
+    "ref": "e25",
+    "role": "link",
+    "name": "View cart",
+    "inViewport": true,
+    "href": "https://fixtures.example/cart"
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "c": "banner"
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Field Notes Supply home",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/"
+    }
+   },
+   {
+    "d": 1,
+    "c": "navigation",
+    "n": "Primary"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Notebooks",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/notebooks"
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Pens",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/pens"
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Sale",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/sale"
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Cart (1)",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/cart"
+    }
+   },
+   {
+    "d": 1,
+    "c": "search"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "searchbox",
+     "name": "Search products",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "button",
+     "name": "Search",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 0,
+    "c": "main"
+   },
+   {
+    "d": 1,
+    "t": "Notebooks",
+    "h": 1
+   },
+   {
+    "d": 1,
+    "t": "Every notebook is stitched by hand in small batches. Read about the paper we use and our 30-day returns policy before you order; orders above $40 ship free."
+   },
+   {
+    "d": 1,
+    "t": "Pocket Dot Grid was added to your cart."
+   },
+   {
+    "d": 1,
+    "t": "Popular this week",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "c": "list"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Pocket Dot Grid",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/p/pocket-dot"
+    },
+    "h": 3
+   },
+   {
+    "d": 2,
+    "t": "48 pages · A6 $9.00"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "button",
+     "name": "Add to cart",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Field Ruled",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/p/field-ruled"
+    },
+    "h": 3
+   },
+   {
+    "d": 2,
+    "t": "64 pages · A5 $12.50"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "button",
+     "name": "Add to cart",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "link",
+     "name": "Studio Blank",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/p/studio-blank"
+    },
+    "h": 3
+   },
+   {
+    "d": 2,
+    "t": "120 pages · B5 $18.00"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "button",
+     "name": "Sold out",
+     "why": "disabled"
+    }
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "clickable",
+     "name": "Build a gift set",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 1,
+    "t": "Shipping rates",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "c": "table",
+    "n": "Rates by region"
+   },
+   {
+    "d": 2,
+    "t": "Region | Standard | Express"
+   },
+   {
+    "d": 2,
+    "t": "Domestic | $4.00 | $9.00"
+   },
+   {
+    "d": 2,
+    "t": "Europe | $11.00 | $24.00"
+   },
+   {
+    "d": 2,
+    "t": "Rest of world | $15.00 | Get a quote"
+   },
+   {
+    "d": 1,
+    "t": "Newsletter",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "c": "form",
+    "n": "Newsletter"
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "textbox",
+     "name": "Email address",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "checkbox",
+     "name": "Weekly digest",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "combobox",
+     "name": "Topic",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 2,
+    "x": {
+     "role": "button",
+     "name": "Subscribe",
+     "why": "covered by dialog \"Added to cart\""
+    }
+   },
+   {
+    "d": 0,
+    "c": "contentinfo"
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Privacy",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/privacy"
+    }
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Terms",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://fixtures.example/terms"
+    }
+   },
+   {
+    "d": 1,
+    "x": {
+     "role": "link",
+     "name": "Follow us",
+     "why": "covered by dialog \"Added to cart\"",
+     "href": "https://social.example.org/fieldnotes"
+    }
+   },
+   {
+    "d": 1,
+    "t": "© 2026 Field Notes Supply. All prices in USD."
+   },
+   {
+    "d": 0,
+    "c": "dialog",
+    "n": "Added to cart"
+   },
+   {
+    "d": 1,
+    "t": "Pocket Dot Grid is in your cart."
+   },
+   {
+    "d": 1,
+    "e": "e24"
+   },
+   {
+    "d": 1,
+    "e": "e25"
+   }
+  ],
+  "notices": [
+   "Pocket Dot Grid was added to your cart."
+  ],
+  "frames": [],
+  "page": {
+   "scrollY": 0,
+   "viewportHeight": 828,
+   "height": 1187,
+   "dialogs": [
+    "dialog \"Added to cart\""
+   ]
+  },
+  "truncated": {
+   "elements": 0,
+   "tree": false
+  }
+ }
+}

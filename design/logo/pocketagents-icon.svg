@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 96 96">
+  <title>PocketAgents</title>
+  <rect width="96" height="96" rx="22" fill="#17181C"/>
+  <circle cx="48" cy="40" r="22" fill="#ECEAE4"/>
+  <rect x="36.5" y="25.5" width="7" height="15" rx="3.5" transform="rotate(8 40 33)" fill="#14161A"/>
+  <rect x="52.5" y="25.5" width="7" height="15" rx="3.5" transform="rotate(8 56 33)" fill="#14161A"/>
+  <path d="M18 50a4 4 0 0 1 4-4H74a4 4 0 0 1 4 4V64a14 14 0 0 1-14 14H32a14 14 0 0 1-14-14Z" fill="#F2B544"/>
+  <path d="M29 57H67" stroke="#1A1306" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 7"/>
+</svg>

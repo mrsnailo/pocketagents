@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Changelog archive</title>
+<style>body { font: 16px/1.4 sans-serif; margin: 0; padding: 12px; } article { margin: 12px 0; }</style>
+</head>
+<body>
+<nav aria-label="Years"><a href="#y2026">2026</a> <a href="#y2025">2025</a> <a href="#y2024">2024</a></nav>
+<main id="list"><h1>Changelog archive</h1></main>
+<script>
+  // 240 releases: enough lines that a snapshot must be cut and continued.
+  var parts = ['sync engine', 'export dialog', 'offline cache', 'search index', 'billing page', 'audit log'];
+  var list = document.getElementById('list');
+  for (var i = 240; i >= 1; i--) {
+    var year = i > 160 ? 2026 : i > 80 ? 2025 : 2024;
+    if (i === 240 || i === 160 || i === 80) {
+      var h = document.createElement('h2');
+      h.id = 'y' + year;
+      h.textContent = 'Releases in ' + year;
+      list.appendChild(h);
+    }
+    var a = document.createElement('article');
+    a.innerHTML = '<h3><a href="/releases/' + i + '">Release ' + i + '</a></h3>' +
+      '<p>Fixes in the ' + parts[i % parts.length] + ' and faster start-up; build ' + (1000 + i * 7) + '.</p>' +
+      (i === 137 ? '<p>This release also adds the <a href="/docs/webhooks">webhook retry policy</a> that many teams asked for last quarter.</p>' : '');
+    list.appendChild(a);
+  }
+  window.__mutate = function () {
+    var extra = document.createElement('article');
+    extra.innerHTML = '<h3><a href="/releases/241">Release 241</a></h3><p>Adds dark mode; build 2687.</p>';
+    list.insertBefore(extra, list.children[2]);
+    window.scrollTo(0, 1800);
+  };
+</script>
+</body>
+</html>

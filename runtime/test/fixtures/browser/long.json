@@ -1,0 +1,7896 @@
+{
+ "before": {
+  "ok": true,
+  "snapshotId": "s1",
+  "url": "https://fixtures.example/long",
+  "title": "Changelog archive",
+  "authWall": false,
+  "elements": [
+   {
+    "ref": "e1",
+    "role": "link",
+    "name": "2026",
+    "inViewport": true,
+    "href": "https://fixtures.example/long.html#y2026"
+   },
+   {
+    "ref": "e2",
+    "role": "link",
+    "name": "2025",
+    "inViewport": true,
+    "href": "https://fixtures.example/long.html#y2025"
+   },
+   {
+    "ref": "e3",
+    "role": "link",
+    "name": "2024",
+    "inViewport": true,
+    "href": "https://fixtures.example/long.html#y2024"
+   },
+   {
+    "ref": "e4",
+    "role": "link",
+    "name": "Release 240",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/240"
+   },
+   {
+    "ref": "e5",
+    "role": "link",
+    "name": "Release 239",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/239"
+   },
+   {
+    "ref": "e6",
+    "role": "link",
+    "name": "Release 238",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/238"
+   },
+   {
+    "ref": "e7",
+    "role": "link",
+    "name": "Release 237",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/237"
+   },
+   {
+    "ref": "e8",
+    "role": "link",
+    "name": "Release 236",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/236"
+   },
+   {
+    "ref": "e9",
+    "role": "link",
+    "name": "Release 235",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/235"
+   },
+   {
+    "ref": "e10",
+    "role": "link",
+    "name": "Release 234",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/234"
+   },
+   {
+    "ref": "e11",
+    "role": "link",
+    "name": "Release 233",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/233"
+   },
+   {
+    "ref": "e12",
+    "role": "link",
+    "name": "Release 232",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/232"
+   },
+   {
+    "ref": "e13",
+    "role": "link",
+    "name": "Release 231",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/231"
+   },
+   {
+    "ref": "e14",
+    "role": "link",
+    "name": "Release 230",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/230"
+   },
+   {
+    "ref": "e15",
+    "role": "link",
+    "name": "Release 229",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/229"
+   },
+   {
+    "ref": "e16",
+    "role": "link",
+    "name": "Release 228",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/228"
+   },
+   {
+    "ref": "e17",
+    "role": "link",
+    "name": "Release 227",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/227"
+   },
+   {
+    "ref": "e18",
+    "role": "link",
+    "name": "Release 226",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/226"
+   },
+   {
+    "ref": "e19",
+    "role": "link",
+    "name": "Release 225",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/225"
+   },
+   {
+    "ref": "e20",
+    "role": "link",
+    "name": "Release 224",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/224"
+   },
+   {
+    "ref": "e21",
+    "role": "link",
+    "name": "Release 223",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/223"
+   },
+   {
+    "ref": "e22",
+    "role": "link",
+    "name": "Release 222",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/222"
+   },
+   {
+    "ref": "e23",
+    "role": "link",
+    "name": "Release 221",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/221"
+   },
+   {
+    "ref": "e24",
+    "role": "link",
+    "name": "Release 220",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/220"
+   },
+   {
+    "ref": "e25",
+    "role": "link",
+    "name": "Release 219",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/219"
+   },
+   {
+    "ref": "e26",
+    "role": "link",
+    "name": "Release 218",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/218"
+   },
+   {
+    "ref": "e27",
+    "role": "link",
+    "name": "Release 217",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/217"
+   },
+   {
+    "ref": "e28",
+    "role": "link",
+    "name": "Release 216",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/216"
+   },
+   {
+    "ref": "e29",
+    "role": "link",
+    "name": "Release 215",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/215"
+   },
+   {
+    "ref": "e30",
+    "role": "link",
+    "name": "Release 214",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/214"
+   },
+   {
+    "ref": "e31",
+    "role": "link",
+    "name": "Release 213",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/213"
+   },
+   {
+    "ref": "e32",
+    "role": "link",
+    "name": "Release 212",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/212"
+   },
+   {
+    "ref": "e33",
+    "role": "link",
+    "name": "Release 211",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/211"
+   },
+   {
+    "ref": "e34",
+    "role": "link",
+    "name": "Release 210",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/210"
+   },
+   {
+    "ref": "e35",
+    "role": "link",
+    "name": "Release 209",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/209"
+   },
+   {
+    "ref": "e36",
+    "role": "link",
+    "name": "Release 208",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/208"
+   },
+   {
+    "ref": "e37",
+    "role": "link",
+    "name": "Release 207",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/207"
+   },
+   {
+    "ref": "e38",
+    "role": "link",
+    "name": "Release 206",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/206"
+   },
+   {
+    "ref": "e39",
+    "role": "link",
+    "name": "Release 205",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/205"
+   },
+   {
+    "ref": "e40",
+    "role": "link",
+    "name": "Release 204",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/204"
+   },
+   {
+    "ref": "e41",
+    "role": "link",
+    "name": "Release 203",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/203"
+   },
+   {
+    "ref": "e42",
+    "role": "link",
+    "name": "Release 202",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/202"
+   },
+   {
+    "ref": "e43",
+    "role": "link",
+    "name": "Release 201",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/201"
+   },
+   {
+    "ref": "e44",
+    "role": "link",
+    "name": "Release 200",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/200"
+   },
+   {
+    "ref": "e45",
+    "role": "link",
+    "name": "Release 199",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/199"
+   },
+   {
+    "ref": "e46",
+    "role": "link",
+    "name": "Release 198",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/198"
+   },
+   {
+    "ref": "e47",
+    "role": "link",
+    "name": "Release 197",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/197"
+   },
+   {
+    "ref": "e48",
+    "role": "link",
+    "name": "Release 196",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/196"
+   },
+   {
+    "ref": "e49",
+    "role": "link",
+    "name": "Release 195",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/195"
+   },
+   {
+    "ref": "e50",
+    "role": "link",
+    "name": "Release 194",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/194"
+   },
+   {
+    "ref": "e51",
+    "role": "link",
+    "name": "Release 193",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/193"
+   },
+   {
+    "ref": "e52",
+    "role": "link",
+    "name": "Release 192",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/192"
+   },
+   {
+    "ref": "e53",
+    "role": "link",
+    "name": "Release 191",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/191"
+   },
+   {
+    "ref": "e54",
+    "role": "link",
+    "name": "Release 190",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/190"
+   },
+   {
+    "ref": "e55",
+    "role": "link",
+    "name": "Release 189",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/189"
+   },
+   {
+    "ref": "e56",
+    "role": "link",
+    "name": "Release 188",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/188"
+   },
+   {
+    "ref": "e57",
+    "role": "link",
+    "name": "Release 187",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/187"
+   },
+   {
+    "ref": "e58",
+    "role": "link",
+    "name": "Release 186",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/186"
+   },
+   {
+    "ref": "e59",
+    "role": "link",
+    "name": "Release 185",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/185"
+   },
+   {
+    "ref": "e60",
+    "role": "link",
+    "name": "Release 184",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/184"
+   },
+   {
+    "ref": "e61",
+    "role": "link",
+    "name": "Release 183",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/183"
+   },
+   {
+    "ref": "e62",
+    "role": "link",
+    "name": "Release 182",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/182"
+   },
+   {
+    "ref": "e63",
+    "role": "link",
+    "name": "Release 181",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/181"
+   },
+   {
+    "ref": "e64",
+    "role": "link",
+    "name": "Release 180",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/180"
+   },
+   {
+    "ref": "e65",
+    "role": "link",
+    "name": "Release 179",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/179"
+   },
+   {
+    "ref": "e66",
+    "role": "link",
+    "name": "Release 178",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/178"
+   },
+   {
+    "ref": "e67",
+    "role": "link",
+    "name": "Release 177",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/177"
+   },
+   {
+    "ref": "e68",
+    "role": "link",
+    "name": "Release 176",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/176"
+   },
+   {
+    "ref": "e69",
+    "role": "link",
+    "name": "Release 175",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/175"
+   },
+   {
+    "ref": "e70",
+    "role": "link",
+    "name": "Release 174",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/174"
+   },
+   {
+    "ref": "e71",
+    "role": "link",
+    "name": "Release 173",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/173"
+   },
+   {
+    "ref": "e72",
+    "role": "link",
+    "name": "Release 172",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/172"
+   },
+   {
+    "ref": "e73",
+    "role": "link",
+    "name": "Release 171",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/171"
+   },
+   {
+    "ref": "e74",
+    "role": "link",
+    "name": "Release 170",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/170"
+   },
+   {
+    "ref": "e75",
+    "role": "link",
+    "name": "Release 169",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/169"
+   },
+   {
+    "ref": "e76",
+    "role": "link",
+    "name": "Release 168",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/168"
+   },
+   {
+    "ref": "e77",
+    "role": "link",
+    "name": "Release 167",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/167"
+   },
+   {
+    "ref": "e78",
+    "role": "link",
+    "name": "Release 166",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/166"
+   },
+   {
+    "ref": "e79",
+    "role": "link",
+    "name": "Release 165",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/165"
+   },
+   {
+    "ref": "e80",
+    "role": "link",
+    "name": "Release 164",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/164"
+   },
+   {
+    "ref": "e81",
+    "role": "link",
+    "name": "Release 163",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/163"
+   },
+   {
+    "ref": "e82",
+    "role": "link",
+    "name": "Release 162",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/162"
+   },
+   {
+    "ref": "e83",
+    "role": "link",
+    "name": "Release 161",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/161"
+   },
+   {
+    "ref": "e84",
+    "role": "link",
+    "name": "Release 160",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/160"
+   },
+   {
+    "ref": "e85",
+    "role": "link",
+    "name": "Release 159",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/159"
+   },
+   {
+    "ref": "e86",
+    "role": "link",
+    "name": "Release 158",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/158"
+   },
+   {
+    "ref": "e87",
+    "role": "link",
+    "name": "Release 157",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/157"
+   },
+   {
+    "ref": "e88",
+    "role": "link",
+    "name": "Release 156",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/156"
+   },
+   {
+    "ref": "e89",
+    "role": "link",
+    "name": "Release 155",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/155"
+   },
+   {
+    "ref": "e90",
+    "role": "link",
+    "name": "Release 154",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/154"
+   },
+   {
+    "ref": "e91",
+    "role": "link",
+    "name": "Release 153",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/153"
+   },
+   {
+    "ref": "e92",
+    "role": "link",
+    "name": "Release 152",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/152"
+   },
+   {
+    "ref": "e93",
+    "role": "link",
+    "name": "Release 151",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/151"
+   },
+   {
+    "ref": "e94",
+    "role": "link",
+    "name": "Release 150",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/150"
+   },
+   {
+    "ref": "e95",
+    "role": "link",
+    "name": "Release 149",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/149"
+   },
+   {
+    "ref": "e96",
+    "role": "link",
+    "name": "Release 148",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/148"
+   },
+   {
+    "ref": "e97",
+    "role": "link",
+    "name": "Release 147",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/147"
+   },
+   {
+    "ref": "e98",
+    "role": "link",
+    "name": "Release 146",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/146"
+   },
+   {
+    "ref": "e99",
+    "role": "link",
+    "name": "Release 145",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/145"
+   },
+   {
+    "ref": "e100",
+    "role": "link",
+    "name": "Release 144",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/144"
+   },
+   {
+    "ref": "e101",
+    "role": "link",
+    "name": "Release 143",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/143"
+   },
+   {
+    "ref": "e102",
+    "role": "link",
+    "name": "Release 142",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/142"
+   },
+   {
+    "ref": "e103",
+    "role": "link",
+    "name": "Release 141",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/141"
+   },
+   {
+    "ref": "e104",
+    "role": "link",
+    "name": "Release 140",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/140"
+   },
+   {
+    "ref": "e105",
+    "role": "link",
+    "name": "Release 139",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/139"
+   },
+   {
+    "ref": "e106",
+    "role": "link",
+    "name": "Release 138",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/138"
+   },
+   {
+    "ref": "e107",
+    "role": "link",
+    "name": "Release 137",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/137"
+   },
+   {
+    "ref": "e108",
+    "role": "link",
+    "name": "webhook retry policy",
+    "inViewport": false,
+    "href": "https://fixtures.example/docs/webhooks"
+   },
+   {
+    "ref": "e109",
+    "role": "link",
+    "name": "Release 136",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/136"
+   },
+   {
+    "ref": "e110",
+    "role": "link",
+    "name": "Release 135",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/135"
+   },
+   {
+    "ref": "e111",
+    "role": "link",
+    "name": "Release 134",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/134"
+   },
+   {
+    "ref": "e112",
+    "role": "link",
+    "name": "Release 133",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/133"
+   },
+   {
+    "ref": "e113",
+    "role": "link",
+    "name": "Release 132",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/132"
+   },
+   {
+    "ref": "e114",
+    "role": "link",
+    "name": "Release 131",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/131"
+   },
+   {
+    "ref": "e115",
+    "role": "link",
+    "name": "Release 130",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/130"
+   },
+   {
+    "ref": "e116",
+    "role": "link",
+    "name": "Release 129",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/129"
+   },
+   {
+    "ref": "e117",
+    "role": "link",
+    "name": "Release 128",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/128"
+   },
+   {
+    "ref": "e118",
+    "role": "link",
+    "name": "Release 127",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/127"
+   },
+   {
+    "ref": "e119",
+    "role": "link",
+    "name": "Release 126",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/126"
+   },
+   {
+    "ref": "e120",
+    "role": "link",
+    "name": "Release 125",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/125"
+   },
+   {
+    "ref": "e121",
+    "role": "link",
+    "name": "Release 124",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/124"
+   },
+   {
+    "ref": "e122",
+    "role": "link",
+    "name": "Release 123",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/123"
+   },
+   {
+    "ref": "e123",
+    "role": "link",
+    "name": "Release 122",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/122"
+   },
+   {
+    "ref": "e124",
+    "role": "link",
+    "name": "Release 121",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/121"
+   },
+   {
+    "ref": "e125",
+    "role": "link",
+    "name": "Release 120",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/120"
+   },
+   {
+    "ref": "e126",
+    "role": "link",
+    "name": "Release 119",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/119"
+   },
+   {
+    "ref": "e127",
+    "role": "link",
+    "name": "Release 118",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/118"
+   },
+   {
+    "ref": "e128",
+    "role": "link",
+    "name": "Release 117",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/117"
+   },
+   {
+    "ref": "e129",
+    "role": "link",
+    "name": "Release 116",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/116"
+   },
+   {
+    "ref": "e130",
+    "role": "link",
+    "name": "Release 115",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/115"
+   },
+   {
+    "ref": "e131",
+    "role": "link",
+    "name": "Release 114",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/114"
+   },
+   {
+    "ref": "e132",
+    "role": "link",
+    "name": "Release 113",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/113"
+   },
+   {
+    "ref": "e133",
+    "role": "link",
+    "name": "Release 112",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/112"
+   },
+   {
+    "ref": "e134",
+    "role": "link",
+    "name": "Release 111",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/111"
+   },
+   {
+    "ref": "e135",
+    "role": "link",
+    "name": "Release 110",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/110"
+   },
+   {
+    "ref": "e136",
+    "role": "link",
+    "name": "Release 109",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/109"
+   },
+   {
+    "ref": "e137",
+    "role": "link",
+    "name": "Release 108",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/108"
+   },
+   {
+    "ref": "e138",
+    "role": "link",
+    "name": "Release 107",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/107"
+   },
+   {
+    "ref": "e139",
+    "role": "link",
+    "name": "Release 106",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/106"
+   },
+   {
+    "ref": "e140",
+    "role": "link",
+    "name": "Release 105",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/105"
+   },
+   {
+    "ref": "e141",
+    "role": "link",
+    "name": "Release 104",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/104"
+   },
+   {
+    "ref": "e142",
+    "role": "link",
+    "name": "Release 103",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/103"
+   },
+   {
+    "ref": "e143",
+    "role": "link",
+    "name": "Release 102",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/102"
+   },
+   {
+    "ref": "e144",
+    "role": "link",
+    "name": "Release 101",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/101"
+   },
+   {
+    "ref": "e145",
+    "role": "link",
+    "name": "Release 100",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/100"
+   },
+   {
+    "ref": "e146",
+    "role": "link",
+    "name": "Release 99",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/99"
+   },
+   {
+    "ref": "e147",
+    "role": "link",
+    "name": "Release 98",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/98"
+   },
+   {
+    "ref": "e148",
+    "role": "link",
+    "name": "Release 97",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/97"
+   },
+   {
+    "ref": "e149",
+    "role": "link",
+    "name": "Release 96",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/96"
+   },
+   {
+    "ref": "e150",
+    "role": "link",
+    "name": "Release 95",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/95"
+   },
+   {
+    "ref": "e151",
+    "role": "link",
+    "name": "Release 94",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/94"
+   },
+   {
+    "ref": "e152",
+    "role": "link",
+    "name": "Release 93",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/93"
+   },
+   {
+    "ref": "e153",
+    "role": "link",
+    "name": "Release 92",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/92"
+   },
+   {
+    "ref": "e154",
+    "role": "link",
+    "name": "Release 91",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/91"
+   },
+   {
+    "ref": "e155",
+    "role": "link",
+    "name": "Release 90",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/90"
+   },
+   {
+    "ref": "e156",
+    "role": "link",
+    "name": "Release 89",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/89"
+   },
+   {
+    "ref": "e157",
+    "role": "link",
+    "name": "Release 88",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/88"
+   },
+   {
+    "ref": "e158",
+    "role": "link",
+    "name": "Release 87",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/87"
+   },
+   {
+    "ref": "e159",
+    "role": "link",
+    "name": "Release 86",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/86"
+   },
+   {
+    "ref": "e160",
+    "role": "link",
+    "name": "Release 85",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/85"
+   },
+   {
+    "ref": "e161",
+    "role": "link",
+    "name": "Release 84",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/84"
+   },
+   {
+    "ref": "e162",
+    "role": "link",
+    "name": "Release 83",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/83"
+   },
+   {
+    "ref": "e163",
+    "role": "link",
+    "name": "Release 82",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/82"
+   },
+   {
+    "ref": "e164",
+    "role": "link",
+    "name": "Release 81",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/81"
+   },
+   {
+    "ref": "e165",
+    "role": "link",
+    "name": "Release 80",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/80"
+   },
+   {
+    "ref": "e166",
+    "role": "link",
+    "name": "Release 79",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/79"
+   },
+   {
+    "ref": "e167",
+    "role": "link",
+    "name": "Release 78",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/78"
+   },
+   {
+    "ref": "e168",
+    "role": "link",
+    "name": "Release 77",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/77"
+   },
+   {
+    "ref": "e169",
+    "role": "link",
+    "name": "Release 76",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/76"
+   },
+   {
+    "ref": "e170",
+    "role": "link",
+    "name": "Release 75",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/75"
+   },
+   {
+    "ref": "e171",
+    "role": "link",
+    "name": "Release 74",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/74"
+   },
+   {
+    "ref": "e172",
+    "role": "link",
+    "name": "Release 73",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/73"
+   },
+   {
+    "ref": "e173",
+    "role": "link",
+    "name": "Release 72",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/72"
+   },
+   {
+    "ref": "e174",
+    "role": "link",
+    "name": "Release 71",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/71"
+   },
+   {
+    "ref": "e175",
+    "role": "link",
+    "name": "Release 70",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/70"
+   },
+   {
+    "ref": "e176",
+    "role": "link",
+    "name": "Release 69",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/69"
+   },
+   {
+    "ref": "e177",
+    "role": "link",
+    "name": "Release 68",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/68"
+   },
+   {
+    "ref": "e178",
+    "role": "link",
+    "name": "Release 67",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/67"
+   },
+   {
+    "ref": "e179",
+    "role": "link",
+    "name": "Release 66",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/66"
+   },
+   {
+    "ref": "e180",
+    "role": "link",
+    "name": "Release 65",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/65"
+   },
+   {
+    "ref": "e181",
+    "role": "link",
+    "name": "Release 64",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/64"
+   },
+   {
+    "ref": "e182",
+    "role": "link",
+    "name": "Release 63",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/63"
+   },
+   {
+    "ref": "e183",
+    "role": "link",
+    "name": "Release 62",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/62"
+   },
+   {
+    "ref": "e184",
+    "role": "link",
+    "name": "Release 61",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/61"
+   },
+   {
+    "ref": "e185",
+    "role": "link",
+    "name": "Release 60",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/60"
+   },
+   {
+    "ref": "e186",
+    "role": "link",
+    "name": "Release 59",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/59"
+   },
+   {
+    "ref": "e187",
+    "role": "link",
+    "name": "Release 58",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/58"
+   },
+   {
+    "ref": "e188",
+    "role": "link",
+    "name": "Release 57",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/57"
+   },
+   {
+    "ref": "e189",
+    "role": "link",
+    "name": "Release 56",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/56"
+   },
+   {
+    "ref": "e190",
+    "role": "link",
+    "name": "Release 55",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/55"
+   },
+   {
+    "ref": "e191",
+    "role": "link",
+    "name": "Release 54",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/54"
+   },
+   {
+    "ref": "e192",
+    "role": "link",
+    "name": "Release 53",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/53"
+   },
+   {
+    "ref": "e193",
+    "role": "link",
+    "name": "Release 52",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/52"
+   },
+   {
+    "ref": "e194",
+    "role": "link",
+    "name": "Release 51",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/51"
+   },
+   {
+    "ref": "e195",
+    "role": "link",
+    "name": "Release 50",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/50"
+   },
+   {
+    "ref": "e196",
+    "role": "link",
+    "name": "Release 49",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/49"
+   },
+   {
+    "ref": "e197",
+    "role": "link",
+    "name": "Release 48",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/48"
+   },
+   {
+    "ref": "e198",
+    "role": "link",
+    "name": "Release 47",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/47"
+   },
+   {
+    "ref": "e199",
+    "role": "link",
+    "name": "Release 46",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/46"
+   },
+   {
+    "ref": "e200",
+    "role": "link",
+    "name": "Release 45",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/45"
+   },
+   {
+    "ref": "e201",
+    "role": "link",
+    "name": "Release 44",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/44"
+   },
+   {
+    "ref": "e202",
+    "role": "link",
+    "name": "Release 43",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/43"
+   },
+   {
+    "ref": "e203",
+    "role": "link",
+    "name": "Release 42",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/42"
+   },
+   {
+    "ref": "e204",
+    "role": "link",
+    "name": "Release 41",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/41"
+   },
+   {
+    "ref": "e205",
+    "role": "link",
+    "name": "Release 40",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/40"
+   },
+   {
+    "ref": "e206",
+    "role": "link",
+    "name": "Release 39",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/39"
+   },
+   {
+    "ref": "e207",
+    "role": "link",
+    "name": "Release 38",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/38"
+   },
+   {
+    "ref": "e208",
+    "role": "link",
+    "name": "Release 37",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/37"
+   },
+   {
+    "ref": "e209",
+    "role": "link",
+    "name": "Release 36",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/36"
+   },
+   {
+    "ref": "e210",
+    "role": "link",
+    "name": "Release 35",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/35"
+   },
+   {
+    "ref": "e211",
+    "role": "link",
+    "name": "Release 34",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/34"
+   },
+   {
+    "ref": "e212",
+    "role": "link",
+    "name": "Release 33",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/33"
+   },
+   {
+    "ref": "e213",
+    "role": "link",
+    "name": "Release 32",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/32"
+   },
+   {
+    "ref": "e214",
+    "role": "link",
+    "name": "Release 31",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/31"
+   },
+   {
+    "ref": "e215",
+    "role": "link",
+    "name": "Release 30",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/30"
+   },
+   {
+    "ref": "e216",
+    "role": "link",
+    "name": "Release 29",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/29"
+   },
+   {
+    "ref": "e217",
+    "role": "link",
+    "name": "Release 28",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/28"
+   },
+   {
+    "ref": "e218",
+    "role": "link",
+    "name": "Release 27",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/27"
+   },
+   {
+    "ref": "e219",
+    "role": "link",
+    "name": "Release 26",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/26"
+   },
+   {
+    "ref": "e220",
+    "role": "link",
+    "name": "Release 25",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/25"
+   },
+   {
+    "ref": "e221",
+    "role": "link",
+    "name": "Release 24",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/24"
+   },
+   {
+    "ref": "e222",
+    "role": "link",
+    "name": "Release 23",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/23"
+   },
+   {
+    "ref": "e223",
+    "role": "link",
+    "name": "Release 22",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/22"
+   },
+   {
+    "ref": "e224",
+    "role": "link",
+    "name": "Release 21",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/21"
+   },
+   {
+    "ref": "e225",
+    "role": "link",
+    "name": "Release 20",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/20"
+   },
+   {
+    "ref": "e226",
+    "role": "link",
+    "name": "Release 19",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/19"
+   },
+   {
+    "ref": "e227",
+    "role": "link",
+    "name": "Release 18",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/18"
+   },
+   {
+    "ref": "e228",
+    "role": "link",
+    "name": "Release 17",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/17"
+   },
+   {
+    "ref": "e229",
+    "role": "link",
+    "name": "Release 16",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/16"
+   },
+   {
+    "ref": "e230",
+    "role": "link",
+    "name": "Release 15",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/15"
+   },
+   {
+    "ref": "e231",
+    "role": "link",
+    "name": "Release 14",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/14"
+   },
+   {
+    "ref": "e232",
+    "role": "link",
+    "name": "Release 13",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/13"
+   },
+   {
+    "ref": "e233",
+    "role": "link",
+    "name": "Release 12",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/12"
+   },
+   {
+    "ref": "e234",
+    "role": "link",
+    "name": "Release 11",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/11"
+   },
+   {
+    "ref": "e235",
+    "role": "link",
+    "name": "Release 10",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/10"
+   },
+   {
+    "ref": "e236",
+    "role": "link",
+    "name": "Release 9",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/9"
+   },
+   {
+    "ref": "e237",
+    "role": "link",
+    "name": "Release 8",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/8"
+   },
+   {
+    "ref": "e238",
+    "role": "link",
+    "name": "Release 7",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/7"
+   },
+   {
+    "ref": "e239",
+    "role": "link",
+    "name": "Release 6",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/6"
+   },
+   {
+    "ref": "e240",
+    "role": "link",
+    "name": "Release 5",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/5"
+   },
+   {
+    "ref": "e241",
+    "role": "link",
+    "name": "Release 4",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/4"
+   },
+   {
+    "ref": "e242",
+    "role": "link",
+    "name": "Release 3",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/3"
+   },
+   {
+    "ref": "e243",
+    "role": "link",
+    "name": "Release 2",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/2"
+   },
+   {
+    "ref": "e244",
+    "role": "link",
+    "name": "Release 1",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/1"
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "c": "navigation",
+    "n": "Years"
+   },
+   {
+    "d": 1,
+    "e": "e1"
+   },
+   {
+    "d": 1,
+    "e": "e2"
+   },
+   {
+    "d": 1,
+    "e": "e3"
+   },
+   {
+    "d": 0,
+    "c": "main"
+   },
+   {
+    "d": 1,
+    "t": "Changelog archive",
+    "h": 1
+   },
+   {
+    "d": 1,
+    "t": "Releases in 2026",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "e": "e4",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2680."
+   },
+   {
+    "d": 1,
+    "e": "e5",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2673."
+   },
+   {
+    "d": 1,
+    "e": "e6",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2666."
+   },
+   {
+    "d": 1,
+    "e": "e7",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2659."
+   },
+   {
+    "d": 1,
+    "e": "e8",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2652."
+   },
+   {
+    "d": 1,
+    "e": "e9",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2645."
+   },
+   {
+    "d": 1,
+    "e": "e10",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2638."
+   },
+   {
+    "d": 1,
+    "e": "e11",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2631."
+   },
+   {
+    "d": 1,
+    "e": "e12",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2624."
+   },
+   {
+    "d": 1,
+    "e": "e13",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2617."
+   },
+   {
+    "d": 1,
+    "e": "e14",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2610."
+   },
+   {
+    "d": 1,
+    "e": "e15",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2603."
+   },
+   {
+    "d": 1,
+    "e": "e16",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2596."
+   },
+   {
+    "d": 1,
+    "e": "e17",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2589."
+   },
+   {
+    "d": 1,
+    "e": "e18",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2582."
+   },
+   {
+    "d": 1,
+    "e": "e19",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2575."
+   },
+   {
+    "d": 1,
+    "e": "e20",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2568."
+   },
+   {
+    "d": 1,
+    "e": "e21",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2561."
+   },
+   {
+    "d": 1,
+    "e": "e22",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2554."
+   },
+   {
+    "d": 1,
+    "e": "e23",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2547."
+   },
+   {
+    "d": 1,
+    "e": "e24",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2540."
+   },
+   {
+    "d": 1,
+    "e": "e25",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2533."
+   },
+   {
+    "d": 1,
+    "e": "e26",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2526."
+   },
+   {
+    "d": 1,
+    "e": "e27",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2519."
+   },
+   {
+    "d": 1,
+    "e": "e28",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2512."
+   },
+   {
+    "d": 1,
+    "e": "e29",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2505."
+   },
+   {
+    "d": 1,
+    "e": "e30",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2498."
+   },
+   {
+    "d": 1,
+    "e": "e31",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2491."
+   },
+   {
+    "d": 1,
+    "e": "e32",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2484."
+   },
+   {
+    "d": 1,
+    "e": "e33",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2477."
+   },
+   {
+    "d": 1,
+    "e": "e34",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2470."
+   },
+   {
+    "d": 1,
+    "e": "e35",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2463."
+   },
+   {
+    "d": 1,
+    "e": "e36",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2456."
+   },
+   {
+    "d": 1,
+    "e": "e37",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2449."
+   },
+   {
+    "d": 1,
+    "e": "e38",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2442."
+   },
+   {
+    "d": 1,
+    "e": "e39",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2435."
+   },
+   {
+    "d": 1,
+    "e": "e40",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2428."
+   },
+   {
+    "d": 1,
+    "e": "e41",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2421."
+   },
+   {
+    "d": 1,
+    "e": "e42",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2414."
+   },
+   {
+    "d": 1,
+    "e": "e43",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2407."
+   },
+   {
+    "d": 1,
+    "e": "e44",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2400."
+   },
+   {
+    "d": 1,
+    "e": "e45",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2393."
+   },
+   {
+    "d": 1,
+    "e": "e46",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2386."
+   },
+   {
+    "d": 1,
+    "e": "e47",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2379."
+   },
+   {
+    "d": 1,
+    "e": "e48",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2372."
+   },
+   {
+    "d": 1,
+    "e": "e49",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2365."
+   },
+   {
+    "d": 1,
+    "e": "e50",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2358."
+   },
+   {
+    "d": 1,
+    "e": "e51",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2351."
+   },
+   {
+    "d": 1,
+    "e": "e52",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2344."
+   },
+   {
+    "d": 1,
+    "e": "e53",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2337."
+   },
+   {
+    "d": 1,
+    "e": "e54",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2330."
+   },
+   {
+    "d": 1,
+    "e": "e55",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2323."
+   },
+   {
+    "d": 1,
+    "e": "e56",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2316."
+   },
+   {
+    "d": 1,
+    "e": "e57",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2309."
+   },
+   {
+    "d": 1,
+    "e": "e58",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2302."
+   },
+   {
+    "d": 1,
+    "e": "e59",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2295."
+   },
+   {
+    "d": 1,
+    "e": "e60",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2288."
+   },
+   {
+    "d": 1,
+    "e": "e61",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2281."
+   },
+   {
+    "d": 1,
+    "e": "e62",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2274."
+   },
+   {
+    "d": 1,
+    "e": "e63",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2267."
+   },
+   {
+    "d": 1,
+    "e": "e64",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2260."
+   },
+   {
+    "d": 1,
+    "e": "e65",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2253."
+   },
+   {
+    "d": 1,
+    "e": "e66",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2246."
+   },
+   {
+    "d": 1,
+    "e": "e67",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2239."
+   },
+   {
+    "d": 1,
+    "e": "e68",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2232."
+   },
+   {
+    "d": 1,
+    "e": "e69",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2225."
+   },
+   {
+    "d": 1,
+    "e": "e70",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2218."
+   },
+   {
+    "d": 1,
+    "e": "e71",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2211."
+   },
+   {
+    "d": 1,
+    "e": "e72",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2204."
+   },
+   {
+    "d": 1,
+    "e": "e73",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2197."
+   },
+   {
+    "d": 1,
+    "e": "e74",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2190."
+   },
+   {
+    "d": 1,
+    "e": "e75",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2183."
+   },
+   {
+    "d": 1,
+    "e": "e76",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2176."
+   },
+   {
+    "d": 1,
+    "e": "e77",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2169."
+   },
+   {
+    "d": 1,
+    "e": "e78",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2162."
+   },
+   {
+    "d": 1,
+    "e": "e79",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2155."
+   },
+   {
+    "d": 1,
+    "e": "e80",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2148."
+   },
+   {
+    "d": 1,
+    "e": "e81",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2141."
+   },
+   {
+    "d": 1,
+    "e": "e82",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2134."
+   },
+   {
+    "d": 1,
+    "e": "e83",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2127."
+   },
+   {
+    "d": 1,
+    "t": "Releases in 2025",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "e": "e84",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2120."
+   },
+   {
+    "d": 1,
+    "e": "e85",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2113."
+   },
+   {
+    "d": 1,
+    "e": "e86",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2106."
+   },
+   {
+    "d": 1,
+    "e": "e87",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2099."
+   },
+   {
+    "d": 1,
+    "e": "e88",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2092."
+   },
+   {
+    "d": 1,
+    "e": "e89",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2085."
+   },
+   {
+    "d": 1,
+    "e": "e90",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2078."
+   },
+   {
+    "d": 1,
+    "e": "e91",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2071."
+   },
+   {
+    "d": 1,
+    "e": "e92",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2064."
+   },
+   {
+    "d": 1,
+    "e": "e93",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2057."
+   },
+   {
+    "d": 1,
+    "e": "e94",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2050."
+   },
+   {
+    "d": 1,
+    "e": "e95",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2043."
+   },
+   {
+    "d": 1,
+    "e": "e96",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2036."
+   },
+   {
+    "d": 1,
+    "e": "e97",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2029."
+   },
+   {
+    "d": 1,
+    "e": "e98",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2022."
+   },
+   {
+    "d": 1,
+    "e": "e99",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2015."
+   },
+   {
+    "d": 1,
+    "e": "e100",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2008."
+   },
+   {
+    "d": 1,
+    "e": "e101",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2001."
+   },
+   {
+    "d": 1,
+    "e": "e102",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1994."
+   },
+   {
+    "d": 1,
+    "e": "e103",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1987."
+   },
+   {
+    "d": 1,
+    "e": "e104",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1980."
+   },
+   {
+    "d": 1,
+    "e": "e105",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1973."
+   },
+   {
+    "d": 1,
+    "e": "e106",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1966."
+   },
+   {
+    "d": 1,
+    "e": "e107",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1959."
+   },
+   {
+    "d": 1,
+    "t": "This release also adds the [e108: webhook retry policy] that many teams asked for last quarter.",
+    "r": [
+     "e108"
+    ]
+   },
+   {
+    "d": 1,
+    "e": "e109",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1952."
+   },
+   {
+    "d": 1,
+    "e": "e110",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1945."
+   },
+   {
+    "d": 1,
+    "e": "e111",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1938."
+   },
+   {
+    "d": 1,
+    "e": "e112",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1931."
+   },
+   {
+    "d": 1,
+    "e": "e113",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1924."
+   },
+   {
+    "d": 1,
+    "e": "e114",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1917."
+   },
+   {
+    "d": 1,
+    "e": "e115",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1910."
+   },
+   {
+    "d": 1,
+    "e": "e116",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1903."
+   },
+   {
+    "d": 1,
+    "e": "e117",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1896."
+   },
+   {
+    "d": 1,
+    "e": "e118",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1889."
+   },
+   {
+    "d": 1,
+    "e": "e119",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1882."
+   },
+   {
+    "d": 1,
+    "e": "e120",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1875."
+   },
+   {
+    "d": 1,
+    "e": "e121",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1868."
+   },
+   {
+    "d": 1,
+    "e": "e122",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1861."
+   },
+   {
+    "d": 1,
+    "e": "e123",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1854."
+   },
+   {
+    "d": 1,
+    "e": "e124",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1847."
+   },
+   {
+    "d": 1,
+    "e": "e125",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1840."
+   },
+   {
+    "d": 1,
+    "e": "e126",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1833."
+   },
+   {
+    "d": 1,
+    "e": "e127",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1826."
+   },
+   {
+    "d": 1,
+    "e": "e128",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1819."
+   },
+   {
+    "d": 1,
+    "e": "e129",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1812."
+   },
+   {
+    "d": 1,
+    "e": "e130",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1805."
+   },
+   {
+    "d": 1,
+    "e": "e131",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1798."
+   },
+   {
+    "d": 1,
+    "e": "e132",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1791."
+   },
+   {
+    "d": 1,
+    "e": "e133",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1784."
+   },
+   {
+    "d": 1,
+    "e": "e134",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1777."
+   },
+   {
+    "d": 1,
+    "e": "e135",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1770."
+   },
+   {
+    "d": 1,
+    "e": "e136",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1763."
+   },
+   {
+    "d": 1,
+    "e": "e137",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1756."
+   },
+   {
+    "d": 1,
+    "e": "e138",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1749."
+   },
+   {
+    "d": 1,
+    "e": "e139",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1742."
+   },
+   {
+    "d": 1,
+    "e": "e140",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1735."
+   },
+   {
+    "d": 1,
+    "e": "e141",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1728."
+   },
+   {
+    "d": 1,
+    "e": "e142",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1721."
+   },
+   {
+    "d": 1,
+    "e": "e143",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1714."
+   },
+   {
+    "d": 1,
+    "e": "e144",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1707."
+   },
+   {
+    "d": 1,
+    "e": "e145",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1700."
+   },
+   {
+    "d": 1,
+    "e": "e146",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1693."
+   },
+   {
+    "d": 1,
+    "e": "e147",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1686."
+   },
+   {
+    "d": 1,
+    "e": "e148",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1679."
+   },
+   {
+    "d": 1,
+    "e": "e149",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1672."
+   },
+   {
+    "d": 1,
+    "e": "e150",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1665."
+   },
+   {
+    "d": 1,
+    "e": "e151",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1658."
+   },
+   {
+    "d": 1,
+    "e": "e152",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1651."
+   },
+   {
+    "d": 1,
+    "e": "e153",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1644."
+   },
+   {
+    "d": 1,
+    "e": "e154",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1637."
+   },
+   {
+    "d": 1,
+    "e": "e155",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1630."
+   },
+   {
+    "d": 1,
+    "e": "e156",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1623."
+   },
+   {
+    "d": 1,
+    "e": "e157",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1616."
+   },
+   {
+    "d": 1,
+    "e": "e158",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1609."
+   },
+   {
+    "d": 1,
+    "e": "e159",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1602."
+   },
+   {
+    "d": 1,
+    "e": "e160",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1595."
+   },
+   {
+    "d": 1,
+    "e": "e161",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1588."
+   },
+   {
+    "d": 1,
+    "e": "e162",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1581."
+   },
+   {
+    "d": 1,
+    "e": "e163",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1574."
+   },
+   {
+    "d": 1,
+    "e": "e164",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1567."
+   },
+   {
+    "d": 1,
+    "t": "Releases in 2024",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "e": "e165",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1560."
+   },
+   {
+    "d": 1,
+    "e": "e166",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1553."
+   },
+   {
+    "d": 1,
+    "e": "e167",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1546."
+   },
+   {
+    "d": 1,
+    "e": "e168",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1539."
+   },
+   {
+    "d": 1,
+    "e": "e169",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1532."
+   },
+   {
+    "d": 1,
+    "e": "e170",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1525."
+   },
+   {
+    "d": 1,
+    "e": "e171",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1518."
+   },
+   {
+    "d": 1,
+    "e": "e172",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1511."
+   },
+   {
+    "d": 1,
+    "e": "e173",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1504."
+   },
+   {
+    "d": 1,
+    "e": "e174",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1497."
+   },
+   {
+    "d": 1,
+    "e": "e175",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1490."
+   },
+   {
+    "d": 1,
+    "e": "e176",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1483."
+   },
+   {
+    "d": 1,
+    "e": "e177",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1476."
+   },
+   {
+    "d": 1,
+    "e": "e178",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1469."
+   },
+   {
+    "d": 1,
+    "e": "e179",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1462."
+   },
+   {
+    "d": 1,
+    "e": "e180",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1455."
+   },
+   {
+    "d": 1,
+    "e": "e181",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1448."
+   },
+   {
+    "d": 1,
+    "e": "e182",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1441."
+   },
+   {
+    "d": 1,
+    "e": "e183",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1434."
+   },
+   {
+    "d": 1,
+    "e": "e184",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1427."
+   },
+   {
+    "d": 1,
+    "e": "e185",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1420."
+   },
+   {
+    "d": 1,
+    "e": "e186",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1413."
+   },
+   {
+    "d": 1,
+    "e": "e187",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1406."
+   },
+   {
+    "d": 1,
+    "e": "e188",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1399."
+   },
+   {
+    "d": 1,
+    "e": "e189",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1392."
+   },
+   {
+    "d": 1,
+    "e": "e190",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1385."
+   },
+   {
+    "d": 1,
+    "e": "e191",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1378."
+   },
+   {
+    "d": 1,
+    "e": "e192",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1371."
+   },
+   {
+    "d": 1,
+    "e": "e193",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1364."
+   },
+   {
+    "d": 1,
+    "e": "e194",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1357."
+   },
+   {
+    "d": 1,
+    "e": "e195",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1350."
+   },
+   {
+    "d": 1,
+    "e": "e196",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1343."
+   },
+   {
+    "d": 1,
+    "e": "e197",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1336."
+   },
+   {
+    "d": 1,
+    "e": "e198",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1329."
+   },
+   {
+    "d": 1,
+    "e": "e199",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1322."
+   },
+   {
+    "d": 1,
+    "e": "e200",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1315."
+   },
+   {
+    "d": 1,
+    "e": "e201",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1308."
+   },
+   {
+    "d": 1,
+    "e": "e202",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1301."
+   },
+   {
+    "d": 1,
+    "e": "e203",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1294."
+   },
+   {
+    "d": 1,
+    "e": "e204",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1287."
+   },
+   {
+    "d": 1,
+    "e": "e205",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1280."
+   },
+   {
+    "d": 1,
+    "e": "e206",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1273."
+   },
+   {
+    "d": 1,
+    "e": "e207",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1266."
+   },
+   {
+    "d": 1,
+    "e": "e208",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1259."
+   },
+   {
+    "d": 1,
+    "e": "e209",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1252."
+   },
+   {
+    "d": 1,
+    "e": "e210",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1245."
+   },
+   {
+    "d": 1,
+    "e": "e211",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1238."
+   },
+   {
+    "d": 1,
+    "e": "e212",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1231."
+   },
+   {
+    "d": 1,
+    "e": "e213",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1224."
+   },
+   {
+    "d": 1,
+    "e": "e214",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1217."
+   },
+   {
+    "d": 1,
+    "e": "e215",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1210."
+   },
+   {
+    "d": 1,
+    "e": "e216",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1203."
+   },
+   {
+    "d": 1,
+    "e": "e217",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1196."
+   },
+   {
+    "d": 1,
+    "e": "e218",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1189."
+   },
+   {
+    "d": 1,
+    "e": "e219",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1182."
+   },
+   {
+    "d": 1,
+    "e": "e220",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1175."
+   },
+   {
+    "d": 1,
+    "e": "e221",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1168."
+   },
+   {
+    "d": 1,
+    "e": "e222",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1161."
+   },
+   {
+    "d": 1,
+    "e": "e223",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1154."
+   },
+   {
+    "d": 1,
+    "e": "e224",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1147."
+   },
+   {
+    "d": 1,
+    "e": "e225",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1140."
+   },
+   {
+    "d": 1,
+    "e": "e226",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1133."
+   },
+   {
+    "d": 1,
+    "e": "e227",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1126."
+   },
+   {
+    "d": 1,
+    "e": "e228",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1119."
+   },
+   {
+    "d": 1,
+    "e": "e229",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1112."
+   },
+   {
+    "d": 1,
+    "e": "e230",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1105."
+   },
+   {
+    "d": 1,
+    "e": "e231",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1098."
+   },
+   {
+    "d": 1,
+    "e": "e232",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1091."
+   },
+   {
+    "d": 1,
+    "e": "e233",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1084."
+   },
+   {
+    "d": 1,
+    "e": "e234",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1077."
+   },
+   {
+    "d": 1,
+    "e": "e235",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1070."
+   },
+   {
+    "d": 1,
+    "e": "e236",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1063."
+   },
+   {
+    "d": 1,
+    "e": "e237",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1056."
+   },
+   {
+    "d": 1,
+    "e": "e238",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1049."
+   },
+   {
+    "d": 1,
+    "e": "e239",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1042."
+   },
+   {
+    "d": 1,
+    "e": "e240",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1035."
+   },
+   {
+    "d": 1,
+    "e": "e241",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1028."
+   },
+   {
+    "d": 1,
+    "e": "e242",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1021."
+   },
+   {
+    "d": 1,
+    "e": "e243",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1014."
+   },
+   {
+    "d": 1,
+    "e": "e244",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1007."
+   }
+  ],
+  "notices": [],
+  "frames": [],
+  "page": {
+   "scrollY": 0,
+   "viewportHeight": 828,
+   "height": 21003,
+   "dialogs": []
+  },
+  "truncated": {
+   "elements": 0,
+   "tree": false
+  }
+ },
+ "after": {
+  "ok": true,
+  "snapshotId": "s2",
+  "url": "https://fixtures.example/long",
+  "title": "Changelog archive",
+  "authWall": false,
+  "elements": [
+   {
+    "ref": "e22",
+    "role": "link",
+    "name": "Release 222",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/222"
+   },
+   {
+    "ref": "e23",
+    "role": "link",
+    "name": "Release 221",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/221"
+   },
+   {
+    "ref": "e24",
+    "role": "link",
+    "name": "Release 220",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/220"
+   },
+   {
+    "ref": "e25",
+    "role": "link",
+    "name": "Release 219",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/219"
+   },
+   {
+    "ref": "e26",
+    "role": "link",
+    "name": "Release 218",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/218"
+   },
+   {
+    "ref": "e27",
+    "role": "link",
+    "name": "Release 217",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/217"
+   },
+   {
+    "ref": "e28",
+    "role": "link",
+    "name": "Release 216",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/216"
+   },
+   {
+    "ref": "e29",
+    "role": "link",
+    "name": "Release 215",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/215"
+   },
+   {
+    "ref": "e30",
+    "role": "link",
+    "name": "Release 214",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/214"
+   },
+   {
+    "ref": "e31",
+    "role": "link",
+    "name": "Release 213",
+    "inViewport": true,
+    "href": "https://fixtures.example/releases/213"
+   },
+   {
+    "ref": "e1",
+    "role": "link",
+    "name": "2026",
+    "inViewport": false,
+    "href": "https://fixtures.example/long.html#y2026"
+   },
+   {
+    "ref": "e2",
+    "role": "link",
+    "name": "2025",
+    "inViewport": false,
+    "href": "https://fixtures.example/long.html#y2025"
+   },
+   {
+    "ref": "e3",
+    "role": "link",
+    "name": "2024",
+    "inViewport": false,
+    "href": "https://fixtures.example/long.html#y2024"
+   },
+   {
+    "ref": "e245",
+    "role": "link",
+    "name": "Release 241",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/241"
+   },
+   {
+    "ref": "e4",
+    "role": "link",
+    "name": "Release 240",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/240"
+   },
+   {
+    "ref": "e5",
+    "role": "link",
+    "name": "Release 239",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/239"
+   },
+   {
+    "ref": "e6",
+    "role": "link",
+    "name": "Release 238",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/238"
+   },
+   {
+    "ref": "e7",
+    "role": "link",
+    "name": "Release 237",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/237"
+   },
+   {
+    "ref": "e8",
+    "role": "link",
+    "name": "Release 236",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/236"
+   },
+   {
+    "ref": "e9",
+    "role": "link",
+    "name": "Release 235",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/235"
+   },
+   {
+    "ref": "e10",
+    "role": "link",
+    "name": "Release 234",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/234"
+   },
+   {
+    "ref": "e11",
+    "role": "link",
+    "name": "Release 233",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/233"
+   },
+   {
+    "ref": "e12",
+    "role": "link",
+    "name": "Release 232",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/232"
+   },
+   {
+    "ref": "e13",
+    "role": "link",
+    "name": "Release 231",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/231"
+   },
+   {
+    "ref": "e14",
+    "role": "link",
+    "name": "Release 230",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/230"
+   },
+   {
+    "ref": "e15",
+    "role": "link",
+    "name": "Release 229",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/229"
+   },
+   {
+    "ref": "e16",
+    "role": "link",
+    "name": "Release 228",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/228"
+   },
+   {
+    "ref": "e17",
+    "role": "link",
+    "name": "Release 227",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/227"
+   },
+   {
+    "ref": "e18",
+    "role": "link",
+    "name": "Release 226",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/226"
+   },
+   {
+    "ref": "e19",
+    "role": "link",
+    "name": "Release 225",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/225"
+   },
+   {
+    "ref": "e20",
+    "role": "link",
+    "name": "Release 224",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/224"
+   },
+   {
+    "ref": "e21",
+    "role": "link",
+    "name": "Release 223",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/223"
+   },
+   {
+    "ref": "e32",
+    "role": "link",
+    "name": "Release 212",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/212"
+   },
+   {
+    "ref": "e33",
+    "role": "link",
+    "name": "Release 211",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/211"
+   },
+   {
+    "ref": "e34",
+    "role": "link",
+    "name": "Release 210",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/210"
+   },
+   {
+    "ref": "e35",
+    "role": "link",
+    "name": "Release 209",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/209"
+   },
+   {
+    "ref": "e36",
+    "role": "link",
+    "name": "Release 208",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/208"
+   },
+   {
+    "ref": "e37",
+    "role": "link",
+    "name": "Release 207",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/207"
+   },
+   {
+    "ref": "e38",
+    "role": "link",
+    "name": "Release 206",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/206"
+   },
+   {
+    "ref": "e39",
+    "role": "link",
+    "name": "Release 205",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/205"
+   },
+   {
+    "ref": "e40",
+    "role": "link",
+    "name": "Release 204",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/204"
+   },
+   {
+    "ref": "e41",
+    "role": "link",
+    "name": "Release 203",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/203"
+   },
+   {
+    "ref": "e42",
+    "role": "link",
+    "name": "Release 202",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/202"
+   },
+   {
+    "ref": "e43",
+    "role": "link",
+    "name": "Release 201",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/201"
+   },
+   {
+    "ref": "e44",
+    "role": "link",
+    "name": "Release 200",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/200"
+   },
+   {
+    "ref": "e45",
+    "role": "link",
+    "name": "Release 199",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/199"
+   },
+   {
+    "ref": "e46",
+    "role": "link",
+    "name": "Release 198",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/198"
+   },
+   {
+    "ref": "e47",
+    "role": "link",
+    "name": "Release 197",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/197"
+   },
+   {
+    "ref": "e48",
+    "role": "link",
+    "name": "Release 196",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/196"
+   },
+   {
+    "ref": "e49",
+    "role": "link",
+    "name": "Release 195",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/195"
+   },
+   {
+    "ref": "e50",
+    "role": "link",
+    "name": "Release 194",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/194"
+   },
+   {
+    "ref": "e51",
+    "role": "link",
+    "name": "Release 193",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/193"
+   },
+   {
+    "ref": "e52",
+    "role": "link",
+    "name": "Release 192",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/192"
+   },
+   {
+    "ref": "e53",
+    "role": "link",
+    "name": "Release 191",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/191"
+   },
+   {
+    "ref": "e54",
+    "role": "link",
+    "name": "Release 190",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/190"
+   },
+   {
+    "ref": "e55",
+    "role": "link",
+    "name": "Release 189",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/189"
+   },
+   {
+    "ref": "e56",
+    "role": "link",
+    "name": "Release 188",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/188"
+   },
+   {
+    "ref": "e57",
+    "role": "link",
+    "name": "Release 187",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/187"
+   },
+   {
+    "ref": "e58",
+    "role": "link",
+    "name": "Release 186",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/186"
+   },
+   {
+    "ref": "e59",
+    "role": "link",
+    "name": "Release 185",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/185"
+   },
+   {
+    "ref": "e60",
+    "role": "link",
+    "name": "Release 184",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/184"
+   },
+   {
+    "ref": "e61",
+    "role": "link",
+    "name": "Release 183",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/183"
+   },
+   {
+    "ref": "e62",
+    "role": "link",
+    "name": "Release 182",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/182"
+   },
+   {
+    "ref": "e63",
+    "role": "link",
+    "name": "Release 181",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/181"
+   },
+   {
+    "ref": "e64",
+    "role": "link",
+    "name": "Release 180",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/180"
+   },
+   {
+    "ref": "e65",
+    "role": "link",
+    "name": "Release 179",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/179"
+   },
+   {
+    "ref": "e66",
+    "role": "link",
+    "name": "Release 178",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/178"
+   },
+   {
+    "ref": "e67",
+    "role": "link",
+    "name": "Release 177",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/177"
+   },
+   {
+    "ref": "e68",
+    "role": "link",
+    "name": "Release 176",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/176"
+   },
+   {
+    "ref": "e69",
+    "role": "link",
+    "name": "Release 175",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/175"
+   },
+   {
+    "ref": "e70",
+    "role": "link",
+    "name": "Release 174",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/174"
+   },
+   {
+    "ref": "e71",
+    "role": "link",
+    "name": "Release 173",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/173"
+   },
+   {
+    "ref": "e72",
+    "role": "link",
+    "name": "Release 172",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/172"
+   },
+   {
+    "ref": "e73",
+    "role": "link",
+    "name": "Release 171",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/171"
+   },
+   {
+    "ref": "e74",
+    "role": "link",
+    "name": "Release 170",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/170"
+   },
+   {
+    "ref": "e75",
+    "role": "link",
+    "name": "Release 169",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/169"
+   },
+   {
+    "ref": "e76",
+    "role": "link",
+    "name": "Release 168",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/168"
+   },
+   {
+    "ref": "e77",
+    "role": "link",
+    "name": "Release 167",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/167"
+   },
+   {
+    "ref": "e78",
+    "role": "link",
+    "name": "Release 166",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/166"
+   },
+   {
+    "ref": "e79",
+    "role": "link",
+    "name": "Release 165",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/165"
+   },
+   {
+    "ref": "e80",
+    "role": "link",
+    "name": "Release 164",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/164"
+   },
+   {
+    "ref": "e81",
+    "role": "link",
+    "name": "Release 163",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/163"
+   },
+   {
+    "ref": "e82",
+    "role": "link",
+    "name": "Release 162",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/162"
+   },
+   {
+    "ref": "e83",
+    "role": "link",
+    "name": "Release 161",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/161"
+   },
+   {
+    "ref": "e84",
+    "role": "link",
+    "name": "Release 160",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/160"
+   },
+   {
+    "ref": "e85",
+    "role": "link",
+    "name": "Release 159",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/159"
+   },
+   {
+    "ref": "e86",
+    "role": "link",
+    "name": "Release 158",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/158"
+   },
+   {
+    "ref": "e87",
+    "role": "link",
+    "name": "Release 157",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/157"
+   },
+   {
+    "ref": "e88",
+    "role": "link",
+    "name": "Release 156",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/156"
+   },
+   {
+    "ref": "e89",
+    "role": "link",
+    "name": "Release 155",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/155"
+   },
+   {
+    "ref": "e90",
+    "role": "link",
+    "name": "Release 154",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/154"
+   },
+   {
+    "ref": "e91",
+    "role": "link",
+    "name": "Release 153",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/153"
+   },
+   {
+    "ref": "e92",
+    "role": "link",
+    "name": "Release 152",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/152"
+   },
+   {
+    "ref": "e93",
+    "role": "link",
+    "name": "Release 151",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/151"
+   },
+   {
+    "ref": "e94",
+    "role": "link",
+    "name": "Release 150",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/150"
+   },
+   {
+    "ref": "e95",
+    "role": "link",
+    "name": "Release 149",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/149"
+   },
+   {
+    "ref": "e96",
+    "role": "link",
+    "name": "Release 148",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/148"
+   },
+   {
+    "ref": "e97",
+    "role": "link",
+    "name": "Release 147",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/147"
+   },
+   {
+    "ref": "e98",
+    "role": "link",
+    "name": "Release 146",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/146"
+   },
+   {
+    "ref": "e99",
+    "role": "link",
+    "name": "Release 145",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/145"
+   },
+   {
+    "ref": "e100",
+    "role": "link",
+    "name": "Release 144",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/144"
+   },
+   {
+    "ref": "e101",
+    "role": "link",
+    "name": "Release 143",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/143"
+   },
+   {
+    "ref": "e102",
+    "role": "link",
+    "name": "Release 142",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/142"
+   },
+   {
+    "ref": "e103",
+    "role": "link",
+    "name": "Release 141",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/141"
+   },
+   {
+    "ref": "e104",
+    "role": "link",
+    "name": "Release 140",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/140"
+   },
+   {
+    "ref": "e105",
+    "role": "link",
+    "name": "Release 139",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/139"
+   },
+   {
+    "ref": "e106",
+    "role": "link",
+    "name": "Release 138",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/138"
+   },
+   {
+    "ref": "e107",
+    "role": "link",
+    "name": "Release 137",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/137"
+   },
+   {
+    "ref": "e108",
+    "role": "link",
+    "name": "webhook retry policy",
+    "inViewport": false,
+    "href": "https://fixtures.example/docs/webhooks"
+   },
+   {
+    "ref": "e109",
+    "role": "link",
+    "name": "Release 136",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/136"
+   },
+   {
+    "ref": "e110",
+    "role": "link",
+    "name": "Release 135",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/135"
+   },
+   {
+    "ref": "e111",
+    "role": "link",
+    "name": "Release 134",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/134"
+   },
+   {
+    "ref": "e112",
+    "role": "link",
+    "name": "Release 133",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/133"
+   },
+   {
+    "ref": "e113",
+    "role": "link",
+    "name": "Release 132",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/132"
+   },
+   {
+    "ref": "e114",
+    "role": "link",
+    "name": "Release 131",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/131"
+   },
+   {
+    "ref": "e115",
+    "role": "link",
+    "name": "Release 130",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/130"
+   },
+   {
+    "ref": "e116",
+    "role": "link",
+    "name": "Release 129",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/129"
+   },
+   {
+    "ref": "e117",
+    "role": "link",
+    "name": "Release 128",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/128"
+   },
+   {
+    "ref": "e118",
+    "role": "link",
+    "name": "Release 127",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/127"
+   },
+   {
+    "ref": "e119",
+    "role": "link",
+    "name": "Release 126",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/126"
+   },
+   {
+    "ref": "e120",
+    "role": "link",
+    "name": "Release 125",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/125"
+   },
+   {
+    "ref": "e121",
+    "role": "link",
+    "name": "Release 124",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/124"
+   },
+   {
+    "ref": "e122",
+    "role": "link",
+    "name": "Release 123",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/123"
+   },
+   {
+    "ref": "e123",
+    "role": "link",
+    "name": "Release 122",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/122"
+   },
+   {
+    "ref": "e124",
+    "role": "link",
+    "name": "Release 121",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/121"
+   },
+   {
+    "ref": "e125",
+    "role": "link",
+    "name": "Release 120",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/120"
+   },
+   {
+    "ref": "e126",
+    "role": "link",
+    "name": "Release 119",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/119"
+   },
+   {
+    "ref": "e127",
+    "role": "link",
+    "name": "Release 118",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/118"
+   },
+   {
+    "ref": "e128",
+    "role": "link",
+    "name": "Release 117",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/117"
+   },
+   {
+    "ref": "e129",
+    "role": "link",
+    "name": "Release 116",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/116"
+   },
+   {
+    "ref": "e130",
+    "role": "link",
+    "name": "Release 115",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/115"
+   },
+   {
+    "ref": "e131",
+    "role": "link",
+    "name": "Release 114",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/114"
+   },
+   {
+    "ref": "e132",
+    "role": "link",
+    "name": "Release 113",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/113"
+   },
+   {
+    "ref": "e133",
+    "role": "link",
+    "name": "Release 112",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/112"
+   },
+   {
+    "ref": "e134",
+    "role": "link",
+    "name": "Release 111",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/111"
+   },
+   {
+    "ref": "e135",
+    "role": "link",
+    "name": "Release 110",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/110"
+   },
+   {
+    "ref": "e136",
+    "role": "link",
+    "name": "Release 109",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/109"
+   },
+   {
+    "ref": "e137",
+    "role": "link",
+    "name": "Release 108",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/108"
+   },
+   {
+    "ref": "e138",
+    "role": "link",
+    "name": "Release 107",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/107"
+   },
+   {
+    "ref": "e139",
+    "role": "link",
+    "name": "Release 106",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/106"
+   },
+   {
+    "ref": "e140",
+    "role": "link",
+    "name": "Release 105",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/105"
+   },
+   {
+    "ref": "e141",
+    "role": "link",
+    "name": "Release 104",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/104"
+   },
+   {
+    "ref": "e142",
+    "role": "link",
+    "name": "Release 103",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/103"
+   },
+   {
+    "ref": "e143",
+    "role": "link",
+    "name": "Release 102",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/102"
+   },
+   {
+    "ref": "e144",
+    "role": "link",
+    "name": "Release 101",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/101"
+   },
+   {
+    "ref": "e145",
+    "role": "link",
+    "name": "Release 100",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/100"
+   },
+   {
+    "ref": "e146",
+    "role": "link",
+    "name": "Release 99",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/99"
+   },
+   {
+    "ref": "e147",
+    "role": "link",
+    "name": "Release 98",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/98"
+   },
+   {
+    "ref": "e148",
+    "role": "link",
+    "name": "Release 97",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/97"
+   },
+   {
+    "ref": "e149",
+    "role": "link",
+    "name": "Release 96",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/96"
+   },
+   {
+    "ref": "e150",
+    "role": "link",
+    "name": "Release 95",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/95"
+   },
+   {
+    "ref": "e151",
+    "role": "link",
+    "name": "Release 94",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/94"
+   },
+   {
+    "ref": "e152",
+    "role": "link",
+    "name": "Release 93",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/93"
+   },
+   {
+    "ref": "e153",
+    "role": "link",
+    "name": "Release 92",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/92"
+   },
+   {
+    "ref": "e154",
+    "role": "link",
+    "name": "Release 91",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/91"
+   },
+   {
+    "ref": "e155",
+    "role": "link",
+    "name": "Release 90",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/90"
+   },
+   {
+    "ref": "e156",
+    "role": "link",
+    "name": "Release 89",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/89"
+   },
+   {
+    "ref": "e157",
+    "role": "link",
+    "name": "Release 88",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/88"
+   },
+   {
+    "ref": "e158",
+    "role": "link",
+    "name": "Release 87",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/87"
+   },
+   {
+    "ref": "e159",
+    "role": "link",
+    "name": "Release 86",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/86"
+   },
+   {
+    "ref": "e160",
+    "role": "link",
+    "name": "Release 85",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/85"
+   },
+   {
+    "ref": "e161",
+    "role": "link",
+    "name": "Release 84",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/84"
+   },
+   {
+    "ref": "e162",
+    "role": "link",
+    "name": "Release 83",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/83"
+   },
+   {
+    "ref": "e163",
+    "role": "link",
+    "name": "Release 82",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/82"
+   },
+   {
+    "ref": "e164",
+    "role": "link",
+    "name": "Release 81",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/81"
+   },
+   {
+    "ref": "e165",
+    "role": "link",
+    "name": "Release 80",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/80"
+   },
+   {
+    "ref": "e166",
+    "role": "link",
+    "name": "Release 79",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/79"
+   },
+   {
+    "ref": "e167",
+    "role": "link",
+    "name": "Release 78",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/78"
+   },
+   {
+    "ref": "e168",
+    "role": "link",
+    "name": "Release 77",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/77"
+   },
+   {
+    "ref": "e169",
+    "role": "link",
+    "name": "Release 76",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/76"
+   },
+   {
+    "ref": "e170",
+    "role": "link",
+    "name": "Release 75",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/75"
+   },
+   {
+    "ref": "e171",
+    "role": "link",
+    "name": "Release 74",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/74"
+   },
+   {
+    "ref": "e172",
+    "role": "link",
+    "name": "Release 73",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/73"
+   },
+   {
+    "ref": "e173",
+    "role": "link",
+    "name": "Release 72",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/72"
+   },
+   {
+    "ref": "e174",
+    "role": "link",
+    "name": "Release 71",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/71"
+   },
+   {
+    "ref": "e175",
+    "role": "link",
+    "name": "Release 70",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/70"
+   },
+   {
+    "ref": "e176",
+    "role": "link",
+    "name": "Release 69",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/69"
+   },
+   {
+    "ref": "e177",
+    "role": "link",
+    "name": "Release 68",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/68"
+   },
+   {
+    "ref": "e178",
+    "role": "link",
+    "name": "Release 67",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/67"
+   },
+   {
+    "ref": "e179",
+    "role": "link",
+    "name": "Release 66",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/66"
+   },
+   {
+    "ref": "e180",
+    "role": "link",
+    "name": "Release 65",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/65"
+   },
+   {
+    "ref": "e181",
+    "role": "link",
+    "name": "Release 64",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/64"
+   },
+   {
+    "ref": "e182",
+    "role": "link",
+    "name": "Release 63",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/63"
+   },
+   {
+    "ref": "e183",
+    "role": "link",
+    "name": "Release 62",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/62"
+   },
+   {
+    "ref": "e184",
+    "role": "link",
+    "name": "Release 61",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/61"
+   },
+   {
+    "ref": "e185",
+    "role": "link",
+    "name": "Release 60",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/60"
+   },
+   {
+    "ref": "e186",
+    "role": "link",
+    "name": "Release 59",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/59"
+   },
+   {
+    "ref": "e187",
+    "role": "link",
+    "name": "Release 58",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/58"
+   },
+   {
+    "ref": "e188",
+    "role": "link",
+    "name": "Release 57",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/57"
+   },
+   {
+    "ref": "e189",
+    "role": "link",
+    "name": "Release 56",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/56"
+   },
+   {
+    "ref": "e190",
+    "role": "link",
+    "name": "Release 55",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/55"
+   },
+   {
+    "ref": "e191",
+    "role": "link",
+    "name": "Release 54",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/54"
+   },
+   {
+    "ref": "e192",
+    "role": "link",
+    "name": "Release 53",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/53"
+   },
+   {
+    "ref": "e193",
+    "role": "link",
+    "name": "Release 52",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/52"
+   },
+   {
+    "ref": "e194",
+    "role": "link",
+    "name": "Release 51",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/51"
+   },
+   {
+    "ref": "e195",
+    "role": "link",
+    "name": "Release 50",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/50"
+   },
+   {
+    "ref": "e196",
+    "role": "link",
+    "name": "Release 49",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/49"
+   },
+   {
+    "ref": "e197",
+    "role": "link",
+    "name": "Release 48",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/48"
+   },
+   {
+    "ref": "e198",
+    "role": "link",
+    "name": "Release 47",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/47"
+   },
+   {
+    "ref": "e199",
+    "role": "link",
+    "name": "Release 46",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/46"
+   },
+   {
+    "ref": "e200",
+    "role": "link",
+    "name": "Release 45",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/45"
+   },
+   {
+    "ref": "e201",
+    "role": "link",
+    "name": "Release 44",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/44"
+   },
+   {
+    "ref": "e202",
+    "role": "link",
+    "name": "Release 43",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/43"
+   },
+   {
+    "ref": "e203",
+    "role": "link",
+    "name": "Release 42",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/42"
+   },
+   {
+    "ref": "e204",
+    "role": "link",
+    "name": "Release 41",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/41"
+   },
+   {
+    "ref": "e205",
+    "role": "link",
+    "name": "Release 40",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/40"
+   },
+   {
+    "ref": "e206",
+    "role": "link",
+    "name": "Release 39",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/39"
+   },
+   {
+    "ref": "e207",
+    "role": "link",
+    "name": "Release 38",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/38"
+   },
+   {
+    "ref": "e208",
+    "role": "link",
+    "name": "Release 37",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/37"
+   },
+   {
+    "ref": "e209",
+    "role": "link",
+    "name": "Release 36",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/36"
+   },
+   {
+    "ref": "e210",
+    "role": "link",
+    "name": "Release 35",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/35"
+   },
+   {
+    "ref": "e211",
+    "role": "link",
+    "name": "Release 34",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/34"
+   },
+   {
+    "ref": "e212",
+    "role": "link",
+    "name": "Release 33",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/33"
+   },
+   {
+    "ref": "e213",
+    "role": "link",
+    "name": "Release 32",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/32"
+   },
+   {
+    "ref": "e214",
+    "role": "link",
+    "name": "Release 31",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/31"
+   },
+   {
+    "ref": "e215",
+    "role": "link",
+    "name": "Release 30",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/30"
+   },
+   {
+    "ref": "e216",
+    "role": "link",
+    "name": "Release 29",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/29"
+   },
+   {
+    "ref": "e217",
+    "role": "link",
+    "name": "Release 28",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/28"
+   },
+   {
+    "ref": "e218",
+    "role": "link",
+    "name": "Release 27",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/27"
+   },
+   {
+    "ref": "e219",
+    "role": "link",
+    "name": "Release 26",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/26"
+   },
+   {
+    "ref": "e220",
+    "role": "link",
+    "name": "Release 25",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/25"
+   },
+   {
+    "ref": "e221",
+    "role": "link",
+    "name": "Release 24",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/24"
+   },
+   {
+    "ref": "e222",
+    "role": "link",
+    "name": "Release 23",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/23"
+   },
+   {
+    "ref": "e223",
+    "role": "link",
+    "name": "Release 22",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/22"
+   },
+   {
+    "ref": "e224",
+    "role": "link",
+    "name": "Release 21",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/21"
+   },
+   {
+    "ref": "e225",
+    "role": "link",
+    "name": "Release 20",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/20"
+   },
+   {
+    "ref": "e226",
+    "role": "link",
+    "name": "Release 19",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/19"
+   },
+   {
+    "ref": "e227",
+    "role": "link",
+    "name": "Release 18",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/18"
+   },
+   {
+    "ref": "e228",
+    "role": "link",
+    "name": "Release 17",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/17"
+   },
+   {
+    "ref": "e229",
+    "role": "link",
+    "name": "Release 16",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/16"
+   },
+   {
+    "ref": "e230",
+    "role": "link",
+    "name": "Release 15",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/15"
+   },
+   {
+    "ref": "e231",
+    "role": "link",
+    "name": "Release 14",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/14"
+   },
+   {
+    "ref": "e232",
+    "role": "link",
+    "name": "Release 13",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/13"
+   },
+   {
+    "ref": "e233",
+    "role": "link",
+    "name": "Release 12",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/12"
+   },
+   {
+    "ref": "e234",
+    "role": "link",
+    "name": "Release 11",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/11"
+   },
+   {
+    "ref": "e235",
+    "role": "link",
+    "name": "Release 10",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/10"
+   },
+   {
+    "ref": "e236",
+    "role": "link",
+    "name": "Release 9",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/9"
+   },
+   {
+    "ref": "e237",
+    "role": "link",
+    "name": "Release 8",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/8"
+   },
+   {
+    "ref": "e238",
+    "role": "link",
+    "name": "Release 7",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/7"
+   },
+   {
+    "ref": "e239",
+    "role": "link",
+    "name": "Release 6",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/6"
+   },
+   {
+    "ref": "e240",
+    "role": "link",
+    "name": "Release 5",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/5"
+   },
+   {
+    "ref": "e241",
+    "role": "link",
+    "name": "Release 4",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/4"
+   },
+   {
+    "ref": "e242",
+    "role": "link",
+    "name": "Release 3",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/3"
+   },
+   {
+    "ref": "e243",
+    "role": "link",
+    "name": "Release 2",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/2"
+   },
+   {
+    "ref": "e244",
+    "role": "link",
+    "name": "Release 1",
+    "inViewport": false,
+    "href": "https://fixtures.example/releases/1"
+   }
+  ],
+  "tree": [
+   {
+    "d": 0,
+    "c": "navigation",
+    "n": "Years"
+   },
+   {
+    "d": 1,
+    "e": "e1"
+   },
+   {
+    "d": 1,
+    "e": "e2"
+   },
+   {
+    "d": 1,
+    "e": "e3"
+   },
+   {
+    "d": 0,
+    "c": "main"
+   },
+   {
+    "d": 1,
+    "t": "Changelog archive",
+    "h": 1
+   },
+   {
+    "d": 1,
+    "t": "Releases in 2026",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "e": "e245",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Adds dark mode; build 2687."
+   },
+   {
+    "d": 1,
+    "e": "e4",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2680."
+   },
+   {
+    "d": 1,
+    "e": "e5",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2673."
+   },
+   {
+    "d": 1,
+    "e": "e6",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2666."
+   },
+   {
+    "d": 1,
+    "e": "e7",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2659."
+   },
+   {
+    "d": 1,
+    "e": "e8",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2652."
+   },
+   {
+    "d": 1,
+    "e": "e9",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2645."
+   },
+   {
+    "d": 1,
+    "e": "e10",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2638."
+   },
+   {
+    "d": 1,
+    "e": "e11",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2631."
+   },
+   {
+    "d": 1,
+    "e": "e12",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2624."
+   },
+   {
+    "d": 1,
+    "e": "e13",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2617."
+   },
+   {
+    "d": 1,
+    "e": "e14",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2610."
+   },
+   {
+    "d": 1,
+    "e": "e15",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2603."
+   },
+   {
+    "d": 1,
+    "e": "e16",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2596."
+   },
+   {
+    "d": 1,
+    "e": "e17",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2589."
+   },
+   {
+    "d": 1,
+    "e": "e18",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2582."
+   },
+   {
+    "d": 1,
+    "e": "e19",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2575."
+   },
+   {
+    "d": 1,
+    "e": "e20",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2568."
+   },
+   {
+    "d": 1,
+    "e": "e21",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2561."
+   },
+   {
+    "d": 1,
+    "e": "e22",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2554."
+   },
+   {
+    "d": 1,
+    "e": "e23",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2547."
+   },
+   {
+    "d": 1,
+    "e": "e24",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2540."
+   },
+   {
+    "d": 1,
+    "e": "e25",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2533."
+   },
+   {
+    "d": 1,
+    "e": "e26",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2526."
+   },
+   {
+    "d": 1,
+    "e": "e27",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2519."
+   },
+   {
+    "d": 1,
+    "e": "e28",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2512."
+   },
+   {
+    "d": 1,
+    "e": "e29",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2505."
+   },
+   {
+    "d": 1,
+    "e": "e30",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2498."
+   },
+   {
+    "d": 1,
+    "e": "e31",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2491."
+   },
+   {
+    "d": 1,
+    "e": "e32",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2484."
+   },
+   {
+    "d": 1,
+    "e": "e33",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2477."
+   },
+   {
+    "d": 1,
+    "e": "e34",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2470."
+   },
+   {
+    "d": 1,
+    "e": "e35",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2463."
+   },
+   {
+    "d": 1,
+    "e": "e36",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2456."
+   },
+   {
+    "d": 1,
+    "e": "e37",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2449."
+   },
+   {
+    "d": 1,
+    "e": "e38",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2442."
+   },
+   {
+    "d": 1,
+    "e": "e39",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2435."
+   },
+   {
+    "d": 1,
+    "e": "e40",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2428."
+   },
+   {
+    "d": 1,
+    "e": "e41",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2421."
+   },
+   {
+    "d": 1,
+    "e": "e42",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2414."
+   },
+   {
+    "d": 1,
+    "e": "e43",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2407."
+   },
+   {
+    "d": 1,
+    "e": "e44",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2400."
+   },
+   {
+    "d": 1,
+    "e": "e45",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2393."
+   },
+   {
+    "d": 1,
+    "e": "e46",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2386."
+   },
+   {
+    "d": 1,
+    "e": "e47",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2379."
+   },
+   {
+    "d": 1,
+    "e": "e48",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2372."
+   },
+   {
+    "d": 1,
+    "e": "e49",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2365."
+   },
+   {
+    "d": 1,
+    "e": "e50",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2358."
+   },
+   {
+    "d": 1,
+    "e": "e51",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2351."
+   },
+   {
+    "d": 1,
+    "e": "e52",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2344."
+   },
+   {
+    "d": 1,
+    "e": "e53",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2337."
+   },
+   {
+    "d": 1,
+    "e": "e54",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2330."
+   },
+   {
+    "d": 1,
+    "e": "e55",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2323."
+   },
+   {
+    "d": 1,
+    "e": "e56",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2316."
+   },
+   {
+    "d": 1,
+    "e": "e57",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2309."
+   },
+   {
+    "d": 1,
+    "e": "e58",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2302."
+   },
+   {
+    "d": 1,
+    "e": "e59",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2295."
+   },
+   {
+    "d": 1,
+    "e": "e60",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2288."
+   },
+   {
+    "d": 1,
+    "e": "e61",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2281."
+   },
+   {
+    "d": 1,
+    "e": "e62",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2274."
+   },
+   {
+    "d": 1,
+    "e": "e63",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2267."
+   },
+   {
+    "d": 1,
+    "e": "e64",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2260."
+   },
+   {
+    "d": 1,
+    "e": "e65",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2253."
+   },
+   {
+    "d": 1,
+    "e": "e66",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2246."
+   },
+   {
+    "d": 1,
+    "e": "e67",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2239."
+   },
+   {
+    "d": 1,
+    "e": "e68",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2232."
+   },
+   {
+    "d": 1,
+    "e": "e69",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2225."
+   },
+   {
+    "d": 1,
+    "e": "e70",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2218."
+   },
+   {
+    "d": 1,
+    "e": "e71",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2211."
+   },
+   {
+    "d": 1,
+    "e": "e72",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2204."
+   },
+   {
+    "d": 1,
+    "e": "e73",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2197."
+   },
+   {
+    "d": 1,
+    "e": "e74",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2190."
+   },
+   {
+    "d": 1,
+    "e": "e75",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2183."
+   },
+   {
+    "d": 1,
+    "e": "e76",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2176."
+   },
+   {
+    "d": 1,
+    "e": "e77",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2169."
+   },
+   {
+    "d": 1,
+    "e": "e78",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2162."
+   },
+   {
+    "d": 1,
+    "e": "e79",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2155."
+   },
+   {
+    "d": 1,
+    "e": "e80",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2148."
+   },
+   {
+    "d": 1,
+    "e": "e81",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2141."
+   },
+   {
+    "d": 1,
+    "e": "e82",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2134."
+   },
+   {
+    "d": 1,
+    "e": "e83",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2127."
+   },
+   {
+    "d": 1,
+    "t": "Releases in 2025",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "e": "e84",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2120."
+   },
+   {
+    "d": 1,
+    "e": "e85",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2113."
+   },
+   {
+    "d": 1,
+    "e": "e86",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2106."
+   },
+   {
+    "d": 1,
+    "e": "e87",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2099."
+   },
+   {
+    "d": 1,
+    "e": "e88",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2092."
+   },
+   {
+    "d": 1,
+    "e": "e89",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2085."
+   },
+   {
+    "d": 1,
+    "e": "e90",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2078."
+   },
+   {
+    "d": 1,
+    "e": "e91",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2071."
+   },
+   {
+    "d": 1,
+    "e": "e92",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2064."
+   },
+   {
+    "d": 1,
+    "e": "e93",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2057."
+   },
+   {
+    "d": 1,
+    "e": "e94",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2050."
+   },
+   {
+    "d": 1,
+    "e": "e95",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2043."
+   },
+   {
+    "d": 1,
+    "e": "e96",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 2036."
+   },
+   {
+    "d": 1,
+    "e": "e97",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 2029."
+   },
+   {
+    "d": 1,
+    "e": "e98",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 2022."
+   },
+   {
+    "d": 1,
+    "e": "e99",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 2015."
+   },
+   {
+    "d": 1,
+    "e": "e100",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 2008."
+   },
+   {
+    "d": 1,
+    "e": "e101",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 2001."
+   },
+   {
+    "d": 1,
+    "e": "e102",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1994."
+   },
+   {
+    "d": 1,
+    "e": "e103",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1987."
+   },
+   {
+    "d": 1,
+    "e": "e104",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1980."
+   },
+   {
+    "d": 1,
+    "e": "e105",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1973."
+   },
+   {
+    "d": 1,
+    "e": "e106",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1966."
+   },
+   {
+    "d": 1,
+    "e": "e107",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1959."
+   },
+   {
+    "d": 1,
+    "t": "This release also adds the [e108: webhook retry policy] that many teams asked for last quarter.",
+    "r": [
+     "e108"
+    ]
+   },
+   {
+    "d": 1,
+    "e": "e109",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1952."
+   },
+   {
+    "d": 1,
+    "e": "e110",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1945."
+   },
+   {
+    "d": 1,
+    "e": "e111",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1938."
+   },
+   {
+    "d": 1,
+    "e": "e112",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1931."
+   },
+   {
+    "d": 1,
+    "e": "e113",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1924."
+   },
+   {
+    "d": 1,
+    "e": "e114",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1917."
+   },
+   {
+    "d": 1,
+    "e": "e115",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1910."
+   },
+   {
+    "d": 1,
+    "e": "e116",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1903."
+   },
+   {
+    "d": 1,
+    "e": "e117",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1896."
+   },
+   {
+    "d": 1,
+    "e": "e118",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1889."
+   },
+   {
+    "d": 1,
+    "e": "e119",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1882."
+   },
+   {
+    "d": 1,
+    "e": "e120",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1875."
+   },
+   {
+    "d": 1,
+    "e": "e121",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1868."
+   },
+   {
+    "d": 1,
+    "e": "e122",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1861."
+   },
+   {
+    "d": 1,
+    "e": "e123",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1854."
+   },
+   {
+    "d": 1,
+    "e": "e124",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1847."
+   },
+   {
+    "d": 1,
+    "e": "e125",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1840."
+   },
+   {
+    "d": 1,
+    "e": "e126",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1833."
+   },
+   {
+    "d": 1,
+    "e": "e127",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1826."
+   },
+   {
+    "d": 1,
+    "e": "e128",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1819."
+   },
+   {
+    "d": 1,
+    "e": "e129",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1812."
+   },
+   {
+    "d": 1,
+    "e": "e130",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1805."
+   },
+   {
+    "d": 1,
+    "e": "e131",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1798."
+   },
+   {
+    "d": 1,
+    "e": "e132",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1791."
+   },
+   {
+    "d": 1,
+    "e": "e133",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1784."
+   },
+   {
+    "d": 1,
+    "e": "e134",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1777."
+   },
+   {
+    "d": 1,
+    "e": "e135",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1770."
+   },
+   {
+    "d": 1,
+    "e": "e136",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1763."
+   },
+   {
+    "d": 1,
+    "e": "e137",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1756."
+   },
+   {
+    "d": 1,
+    "e": "e138",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1749."
+   },
+   {
+    "d": 1,
+    "e": "e139",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1742."
+   },
+   {
+    "d": 1,
+    "e": "e140",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1735."
+   },
+   {
+    "d": 1,
+    "e": "e141",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1728."
+   },
+   {
+    "d": 1,
+    "e": "e142",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1721."
+   },
+   {
+    "d": 1,
+    "e": "e143",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1714."
+   },
+   {
+    "d": 1,
+    "e": "e144",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1707."
+   },
+   {
+    "d": 1,
+    "e": "e145",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1700."
+   },
+   {
+    "d": 1,
+    "e": "e146",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1693."
+   },
+   {
+    "d": 1,
+    "e": "e147",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1686."
+   },
+   {
+    "d": 1,
+    "e": "e148",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1679."
+   },
+   {
+    "d": 1,
+    "e": "e149",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1672."
+   },
+   {
+    "d": 1,
+    "e": "e150",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1665."
+   },
+   {
+    "d": 1,
+    "e": "e151",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1658."
+   },
+   {
+    "d": 1,
+    "e": "e152",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1651."
+   },
+   {
+    "d": 1,
+    "e": "e153",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1644."
+   },
+   {
+    "d": 1,
+    "e": "e154",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1637."
+   },
+   {
+    "d": 1,
+    "e": "e155",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1630."
+   },
+   {
+    "d": 1,
+    "e": "e156",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1623."
+   },
+   {
+    "d": 1,
+    "e": "e157",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1616."
+   },
+   {
+    "d": 1,
+    "e": "e158",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1609."
+   },
+   {
+    "d": 1,
+    "e": "e159",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1602."
+   },
+   {
+    "d": 1,
+    "e": "e160",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1595."
+   },
+   {
+    "d": 1,
+    "e": "e161",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1588."
+   },
+   {
+    "d": 1,
+    "e": "e162",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1581."
+   },
+   {
+    "d": 1,
+    "e": "e163",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1574."
+   },
+   {
+    "d": 1,
+    "e": "e164",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1567."
+   },
+   {
+    "d": 1,
+    "t": "Releases in 2024",
+    "h": 2
+   },
+   {
+    "d": 1,
+    "e": "e165",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1560."
+   },
+   {
+    "d": 1,
+    "e": "e166",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1553."
+   },
+   {
+    "d": 1,
+    "e": "e167",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1546."
+   },
+   {
+    "d": 1,
+    "e": "e168",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1539."
+   },
+   {
+    "d": 1,
+    "e": "e169",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1532."
+   },
+   {
+    "d": 1,
+    "e": "e170",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1525."
+   },
+   {
+    "d": 1,
+    "e": "e171",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1518."
+   },
+   {
+    "d": 1,
+    "e": "e172",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1511."
+   },
+   {
+    "d": 1,
+    "e": "e173",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1504."
+   },
+   {
+    "d": 1,
+    "e": "e174",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1497."
+   },
+   {
+    "d": 1,
+    "e": "e175",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1490."
+   },
+   {
+    "d": 1,
+    "e": "e176",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1483."
+   },
+   {
+    "d": 1,
+    "e": "e177",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1476."
+   },
+   {
+    "d": 1,
+    "e": "e178",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1469."
+   },
+   {
+    "d": 1,
+    "e": "e179",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1462."
+   },
+   {
+    "d": 1,
+    "e": "e180",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1455."
+   },
+   {
+    "d": 1,
+    "e": "e181",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1448."
+   },
+   {
+    "d": 1,
+    "e": "e182",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1441."
+   },
+   {
+    "d": 1,
+    "e": "e183",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1434."
+   },
+   {
+    "d": 1,
+    "e": "e184",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1427."
+   },
+   {
+    "d": 1,
+    "e": "e185",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1420."
+   },
+   {
+    "d": 1,
+    "e": "e186",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1413."
+   },
+   {
+    "d": 1,
+    "e": "e187",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1406."
+   },
+   {
+    "d": 1,
+    "e": "e188",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1399."
+   },
+   {
+    "d": 1,
+    "e": "e189",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1392."
+   },
+   {
+    "d": 1,
+    "e": "e190",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1385."
+   },
+   {
+    "d": 1,
+    "e": "e191",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1378."
+   },
+   {
+    "d": 1,
+    "e": "e192",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1371."
+   },
+   {
+    "d": 1,
+    "e": "e193",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1364."
+   },
+   {
+    "d": 1,
+    "e": "e194",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1357."
+   },
+   {
+    "d": 1,
+    "e": "e195",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1350."
+   },
+   {
+    "d": 1,
+    "e": "e196",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1343."
+   },
+   {
+    "d": 1,
+    "e": "e197",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1336."
+   },
+   {
+    "d": 1,
+    "e": "e198",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1329."
+   },
+   {
+    "d": 1,
+    "e": "e199",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1322."
+   },
+   {
+    "d": 1,
+    "e": "e200",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1315."
+   },
+   {
+    "d": 1,
+    "e": "e201",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1308."
+   },
+   {
+    "d": 1,
+    "e": "e202",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1301."
+   },
+   {
+    "d": 1,
+    "e": "e203",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1294."
+   },
+   {
+    "d": 1,
+    "e": "e204",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1287."
+   },
+   {
+    "d": 1,
+    "e": "e205",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1280."
+   },
+   {
+    "d": 1,
+    "e": "e206",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1273."
+   },
+   {
+    "d": 1,
+    "e": "e207",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1266."
+   },
+   {
+    "d": 1,
+    "e": "e208",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1259."
+   },
+   {
+    "d": 1,
+    "e": "e209",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1252."
+   },
+   {
+    "d": 1,
+    "e": "e210",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1245."
+   },
+   {
+    "d": 1,
+    "e": "e211",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1238."
+   },
+   {
+    "d": 1,
+    "e": "e212",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1231."
+   },
+   {
+    "d": 1,
+    "e": "e213",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1224."
+   },
+   {
+    "d": 1,
+    "e": "e214",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1217."
+   },
+   {
+    "d": 1,
+    "e": "e215",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1210."
+   },
+   {
+    "d": 1,
+    "e": "e216",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1203."
+   },
+   {
+    "d": 1,
+    "e": "e217",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1196."
+   },
+   {
+    "d": 1,
+    "e": "e218",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1189."
+   },
+   {
+    "d": 1,
+    "e": "e219",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1182."
+   },
+   {
+    "d": 1,
+    "e": "e220",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1175."
+   },
+   {
+    "d": 1,
+    "e": "e221",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1168."
+   },
+   {
+    "d": 1,
+    "e": "e222",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1161."
+   },
+   {
+    "d": 1,
+    "e": "e223",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1154."
+   },
+   {
+    "d": 1,
+    "e": "e224",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1147."
+   },
+   {
+    "d": 1,
+    "e": "e225",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1140."
+   },
+   {
+    "d": 1,
+    "e": "e226",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1133."
+   },
+   {
+    "d": 1,
+    "e": "e227",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1126."
+   },
+   {
+    "d": 1,
+    "e": "e228",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1119."
+   },
+   {
+    "d": 1,
+    "e": "e229",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1112."
+   },
+   {
+    "d": 1,
+    "e": "e230",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1105."
+   },
+   {
+    "d": 1,
+    "e": "e231",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1098."
+   },
+   {
+    "d": 1,
+    "e": "e232",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1091."
+   },
+   {
+    "d": 1,
+    "e": "e233",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1084."
+   },
+   {
+    "d": 1,
+    "e": "e234",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1077."
+   },
+   {
+    "d": 1,
+    "e": "e235",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1070."
+   },
+   {
+    "d": 1,
+    "e": "e236",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1063."
+   },
+   {
+    "d": 1,
+    "e": "e237",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1056."
+   },
+   {
+    "d": 1,
+    "e": "e238",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1049."
+   },
+   {
+    "d": 1,
+    "e": "e239",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the sync engine and faster start-up; build 1042."
+   },
+   {
+    "d": 1,
+    "e": "e240",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the audit log and faster start-up; build 1035."
+   },
+   {
+    "d": 1,
+    "e": "e241",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the billing page and faster start-up; build 1028."
+   },
+   {
+    "d": 1,
+    "e": "e242",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the search index and faster start-up; build 1021."
+   },
+   {
+    "d": 1,
+    "e": "e243",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the offline cache and faster start-up; build 1014."
+   },
+   {
+    "d": 1,
+    "e": "e244",
+    "h": 3
+   },
+   {
+    "d": 1,
+    "t": "Fixes in the export dialog and faster start-up; build 1007."
+   }
+  ],
+  "notices": [],
+  "frames": [],
+  "page": {
+   "scrollY": 1800,
+   "viewportHeight": 828,
+   "height": 21089,
+   "dialogs": []
+  },
+  "truncated": {
+   "elements": 0,
+   "tree": false
+  }
+ }
+}

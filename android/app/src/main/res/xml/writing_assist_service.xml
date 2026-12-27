@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Writing assist floating button. Focus and window changes only (no keystrokes); not an
+     accessibility tool (isAccessibilityTool=false): it is an opt-in writing aid. -->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewFocused|typeViewTextSelectionChanged|typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds"
+    android:canRetrieveWindowContent="true"
+    android:notificationTimeout="150"
+    android:isAccessibilityTool="false"
+    android:description="@string/writing_assist_service_summary"
+    android:summary="@string/writing_assist_service_summary" />

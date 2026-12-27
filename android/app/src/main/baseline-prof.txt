@@ -1,0 +1,17 @@
+# ART descriptors for the Kotlin file classes and their generated Compose methods.
+HLcom/pocketagents/ui/ChatScreenKt;->ChatScreen(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->Header(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->AgentChip(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->Led(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->DateDivider(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->UserMessage(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->AgentMessage(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->ToolChip(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->ApprovalCard(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->Composer(**)**
+HLcom/pocketagents/ui/ChatScreenKt;->BottomTabs(**)**
+HLandroidx/compose/runtime/ComposerKt;->**(**)**
+HLandroidx/compose/foundation/lazy/LazyDslKt;->LazyColumn(**)**
+HLandroidx/compose/material3/SurfaceKt;->Surface(**)**
+HLandroidx/compose/material3/TextKt;->Text(**)**
+HLandroidx/compose/material3/TextFieldKt;->TextField(**)**

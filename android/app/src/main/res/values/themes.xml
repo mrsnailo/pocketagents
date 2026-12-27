@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.PocketAgents" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Android 12+ Splash Screen -->
+        <item name="android:windowSplashScreenBackground">#17181C</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/ic_splash_logo</item>
+        <item name="android:windowSplashScreenIconBackgroundColor">#17181C</item>
+    </style>
+
+    <!-- Writing assist sheet over other apps: transparent window, the sheet draws its own scrim. -->
+    <style name="Theme.PocketAgents.Assist" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+</resources>

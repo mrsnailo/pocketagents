@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Home-screen widget colours (RemoteViews cannot read the Compose theme). -->
+<resources>
+    <color name="widget_container">#FFCDEBDF</color>
+    <color name="widget_on_container">#FF0B3D33</color>
+</resources>

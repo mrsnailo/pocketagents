@@ -1,0 +1,240 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$ref": "#/definitions/Envelope",
+  "type": "object",
+  "definitions": {
+    "Envelope": {
+      "type": "object",
+      "required": ["v", "id", "type", "ts", "payload"],
+      "properties": {
+        "v": {"type": "integer", "const": 1},
+        "id": {"type": "string"},
+        "type": {"type": "string"},
+        "ts": {"type": "number"},
+        "seq": {"type": "integer"},
+        "payload": {}
+      }
+    },
+    "Hello": {
+      "type": "object",
+      "required": ["capabilities", "token"],
+      "properties": {
+        "capabilities": {"type": "array", "items": {"type": "string"}},
+        "token": {"type": "string"},
+        "resumeFromSeq": {"type": "integer"}
+      }
+    },
+    "Ready": {
+      "type": "object",
+      "required": ["ok", "serverSeq"],
+      "properties": {
+        "ok": {"type": "boolean"},
+        "serverSeq": {"type": "integer"}
+      }
+    },
+    "Error": {
+      "type": "object",
+      "required": ["code", "message", "retryable"],
+      "properties": {
+        "code": {"type": "integer"},
+        "message": {"type": "string"},
+        "retryable": {"type": "boolean"},
+        "details": {}
+      }
+    },
+    "BrowserAction": {
+      "type": "object",
+      "required": ["actionId", "action"],
+      "properties": {
+        "actionId": {"type": "string"},
+        "action": {"type": "string", "enum": ["open", "navigate", "snapshot", "act", "wait", "screenshot", "close", "tab", "mode", "extract", "click", "fill", "eval"]},
+        "taskId": {"type": "string"},
+        "url": {"type": "string"},
+        "ref": {"type": "string", "pattern": "^(f[0-9]+)?e[0-9]{1,5}$"},
+        "kind": {"type": "string", "enum": ["click", "fill", "select", "check", "press", "scroll"]},
+        "value": {"type": "string"},
+        "selector": {"type": "string"},
+        "snapshotId": {"type": "string"},
+        "options": {
+          "type": "object",
+          "properties": {
+            "maxChars": {"type": "integer"},
+            "mode": {"type": "string", "enum": ["interactive", "text", "both"]},
+            "waitFor": {"type": "string", "enum": ["load", "settle", "text", "ref"]},
+            "waitValue": {"type": "string"},
+            "maxWidth": {"type": "integer"},
+            "allowCommit": {"type": "boolean"},
+            "text": {"type": "string"},
+            "op": {"type": "string", "enum": ["new", "switch", "close", "list"]},
+            "tabId": {"type": "string", "pattern": "^t[0-9]{1,4}$"},
+            "space": {"type": "string", "enum": ["owner", "agent", "ephemeral"]},
+            "spaceKey": {"type": ["string", "null"]},
+            "domains": {"type": "array", "items": {"type": "string"}}
+          }
+        },
+        "needsApproval": {"type": "boolean"},
+        "visible": {"type": "boolean"},
+        "timeoutMs": {"type": "integer"},
+        "approvalId": {"type": "string"}
+      }
+    },
+    "BrowserResult": {
+      "type": "object",
+      "required": ["actionId", "ok"],
+      "properties": {
+        "actionId": {"type": "string"},
+        "ok": {"type": "boolean"},
+        "resultText": {"type": "string"},
+        "resultJson": {},
+        "error": {"type": "string"},
+        "status": {"type": "string", "enum": ["ok", "waiting_browser", "waiting_approval", "waiting_owner", "timeout", "error"]}
+      }
+    },
+    "BrowserTask": {
+      "type": "object",
+      "required": ["taskId", "op", "goal", "domains", "space", "status", "expiresAt", "approvalId", "httpHosts"],
+      "properties": {
+        "taskId": {"type": "string"},
+        "op": {"type": "string", "enum": ["open", "update", "close"]},
+        "agentId": {"type": "string"},
+        "sessionId": {"type": "string"},
+        "goal": {"type": "string"},
+        "domains": {"type": "array", "items": {"type": "string"}},
+        "space": {"type": "string", "enum": ["owner", "agent", "ephemeral"]},
+        "spaceKey": {"type": "string"},
+        "status": {"type": "string", "enum": ["pending", "active", "closed"]},
+        "expiresAt": {"type": "integer"},
+        "approvalId": {"type": "string"},
+        "httpHosts": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "BrowserTasksSync": {
+      "type": "object",
+      "properties": {}
+    },
+    "BrowserEvent": {
+      "type": "object",
+      "required": ["taskId", "type", "at"],
+      "properties": {
+        "taskId": {"type": "string"},
+        "type": {"type": "string", "enum": ["navigated", "auth_wall", "navigation_blocked", "download_blocked", "dialog", "renderer_gone", "commit_detected"]},
+        "url": {"type": "string"},
+        "detail": {"type": "string"},
+        "at": {"type": "integer"}
+      }
+    },
+    "BrowserMode": {
+      "type": "object",
+      "required": ["taskId", "mode", "at"],
+      "properties": {
+        "taskId": {"type": "string"},
+        "mode": {"type": "string", "enum": ["AGENT", "HUMAN", "PAUSED", "CLOSED"]},
+        "reason": {"type": "string", "enum": ["owner", "auth_wall", "agent_request", "payment", "timeout", "stop", "restart", "stale"]},
+        "note": {"type": "string"},
+        "at": {"type": "integer"}
+      }
+    },
+    "BrowserTakeover": {
+      "type": "object",
+      "required": ["taskId", "reason"],
+      "properties": {
+        "taskId": {"type": "string"},
+        "reason": {"type": "string"},
+        "message": {"type": "string"}
+      }
+    },
+    "Agent": {
+      "type": "object",
+      "required": ["id", "name", "description", "instructions", "configJson", "approvalMode", "enabled", "createdAt", "updatedAt"],
+      "properties": {
+        "id": {"type": "string"},
+        "name": {"type": "string", "minLength": 1, "maxLength": 40},
+        "description": {"type": "string"},
+        "instructions": {"type": "string"},
+        "configJson": {"type": "string"},
+        "approvalMode": {"type": "string", "enum": ["ask_first", "accept_edits", "plan_only"]},
+        "enabled": {"type": "boolean"},
+        "createdAt": {"type": "integer"},
+        "updatedAt": {"type": "integer"}
+      }
+    },
+    "AgentsCreate": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name": {"type": "string", "description": "Trimmed; required; at most 40 characters; unique per project ignoring case."},
+        "description": {"type": "string", "maxLength": 200},
+        "instructions": {"type": "string", "maxLength": 20000},
+        "modelGroup": {"type": "string"},
+        "avatar": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "style": {"type": "string", "maxLength": 64},
+            "seed": {"type": "string", "maxLength": 64}
+          }
+        },
+        "approvalMode": {"type": "string", "enum": ["ask_first", "accept_edits", "plan_only"]},
+        "configJson": {"type": "string"}
+      }
+    },
+    "AgentsCreated": {
+      "type": "object",
+      "required": ["ok", "requestId"],
+      "properties": {
+        "ok": {"type": "boolean"},
+        "requestId": {"type": "string"},
+        "agent": {"$ref": "#/definitions/Agent"},
+        "reason": {"type": "string", "enum": ["NAME_REQUIRED", "NAME_TOO_LONG", "NAME_TAKEN", "DESCRIPTION_TOO_LONG", "INSTRUCTIONS_TOO_LONG", "INVALID_AGENT_CONFIG", "INVALID_APPROVAL_MODE", "PROJECT_NOT_FOUND"]}
+      }
+    },
+    "AgentsDelete": {
+      "type": "object",
+      "required": ["agentId"],
+      "properties": {
+        "agentId": {"type": "string"}
+      }
+    },
+    "AgentsDeleted": {
+      "type": "object",
+      "required": ["ok", "requestId"],
+      "properties": {
+        "ok": {"type": "boolean"},
+        "requestId": {"type": "string"},
+        "agentId": {"type": "string"},
+        "deletedSessions": {"type": "integer"},
+        "reason": {"type": "string", "enum": ["AGENT_ID_REQUIRED", "AGENT_NOT_FOUND", "LAST_AGENT"]}
+      }
+    },
+    "ProjectsClone": {"type": "object", "properties": {"url": {"type": "string", "pattern": "^https://"}, "github": {"type": "object", "required": ["owner", "repo"], "properties": {"owner": {"type": "string"}, "repo": {"type": "string"}}}, "branch": {"type": "string"}, "accountRef": {"type": "string", "pattern": "^git:"}, "name": {"type": "string"}}},
+    "GitProgress": {"type": "object", "required": ["jobId", "projectId", "state", "phase", "percent", "overallPercent"], "properties": {"jobId": {"type": "string"}, "projectId": {"type": "string"}, "name": {"type": "string"}, "state": {"type": "string", "enum": ["running", "done", "failed", "cancelled"]}, "phase": {"type": "string", "enum": ["queued", "connecting", "enumerating", "counting", "compressing", "receiving", "resolving", "checkout", "finalizing", "done"]}, "percent": {"type": "integer", "minimum": 0, "maximum": 100}, "overallPercent": {"type": "integer", "minimum": 0, "maximum": 100}, "receivedBytes": {"type": "integer"}, "error": {"type": "string"}, "errorCode": {"type": "string"}}},
+    "ProjectsGitState": {"type": "object", "required": ["projectId"], "properties": {"projectId": {"type": "string"}}},
+    "ProjectsDeleteLocal": {"type": "object", "required": ["projectId", "confirm"], "properties": {"projectId": {"type": "string"}, "confirm": {"const": true}}},
+    "GithubReposList": {"type": "object", "properties": {"query": {"type": "string"}}},
+    "GitSessionFinish": {"type": "object", "required": ["sessionId", "action"], "properties": {"sessionId": {"type": "string"}, "projectId": {"type": "string"}, "action": {"type": "string", "enum": ["merge", "push", "pr", "discard"]}}},
+    "GitAccountSummary": {"type": "object", "required": ["host", "provider", "kind", "login", "verified", "status", "isDefault"], "properties": {"host": {"type": "string"}, "provider": {"type": "string", "enum": ["github", "generic"]}, "kind": {"type": "string", "enum": ["github_app", "pat"]}, "login": {"type": "string"}, "displayName": {"type": "string"}, "email": {"type": "string"}, "verified": {"type": "boolean"}, "status": {"type": "string", "enum": ["connected", "locked", "needs_reconnect"]}, "expiresAt": {"type": "integer"}, "isDefault": {"type": "boolean"}}},
+    "GitAccountsUpdated": {"type": "object", "required": ["accounts", "githubClientIdConfigured"], "properties": {"accounts": {"type": "array", "items": {"$ref": "#/definitions/GitAccountSummary"}}, "githubClientIdConfigured": {"type": "boolean"}}},
+    "GitAccountsAddToken": {"type": "object", "required": ["token"], "properties": {"host": {"type": "string"}, "username": {"type": "string"}, "token": {"type": "string", "maxLength": 4096}, "email": {"type": "string"}, "displayName": {"type": "string"}, "testUrl": {"type": "string", "pattern": "^https://"}, "requestId": {"type": "string"}}},
+    "GitAccountsAdded": {"type": "object", "required": ["host", "ok"], "properties": {"requestId": {"type": "string"}, "host": {"type": "string"}, "ok": {"type": "boolean"}, "login": {"type": "string"}, "code": {"type": "string"}, "error": {"type": "string"}}},
+    "GitAccountsRemove": {"type": "object", "required": ["host"], "properties": {"host": {"type": "string"}}},
+    "GitAccountsRemoved": {"type": "object", "required": ["host", "ok"], "properties": {"host": {"type": "string"}, "ok": {"type": "boolean"}, "code": {"type": "string"}, "error": {"type": "string"}}},
+    "GitGithubDevice": {"type": "object", "required": ["flowId", "userCode", "verificationUri", "expiresIn", "interval"], "properties": {"flowId": {"type": "string"}, "userCode": {"type": "string"}, "verificationUri": {"type": "string", "pattern": "^https://github\\.com/"}, "expiresIn": {"type": "integer"}, "interval": {"type": "integer"}}},
+    "GitGithubDeviceStatus": {"type": "object", "required": ["flowId", "status"], "properties": {"flowId": {"type": "string"}, "status": {"type": "string", "enum": ["pending", "saving", "authorized", "expired", "denied", "cancelled", "error"]}, "login": {"type": "string"}, "displayName": {"type": "string"}, "interval": {"type": "integer"}, "code": {"type": "string"}, "error": {"type": "string"}}},
+    "GitGithubDeviceRef": {"type": "object", "properties": {"flowId": {"type": "string"}}},
+    "GitCredentialsPersist": {"type": "object", "required": ["requestId", "op", "name"], "properties": {"requestId": {"type": "string"}, "op": {"type": "string", "enum": ["save", "remove"]}, "name": {"type": "string", "pattern": "^git:"}, "value": {"type": "string", "maxLength": 8192}}},
+    "GitCredentialsPersisted": {"type": "object", "required": ["requestId", "ok"], "properties": {"requestId": {"type": "string"}, "ok": {"type": "boolean"}, "error": {"type": "string"}}},
+    "GitCredentialsAttach": {"type": "object", "properties": {}},
+    "$comment_gateway": "Admin Gateway frames (supervisor :main, docs/pa-cli-design.md §3). Device-facing only; never forwarded to the runtime. Scopes per frame: shared/protocol/gateway-scopes.json.",
+    "GatewayReady": {"type": "object", "required": ["paired", "appVersion"], "properties": {"paired": {"type": "boolean"}, "appVersion": {"type": "string"}, "pairingOpen": {"type": "boolean"}, "device": {"$ref": "#/definitions/GatewayDevice"}}},
+    "GatewayDevice": {"type": "object", "required": ["id", "name", "scopes", "createdAt", "expiresAt"], "properties": {"id": {"type": "string"}, "name": {"type": "string", "maxLength": 64}, "scopes": {"type": "array", "items": {"type": "string", "enum": ["read", "chat", "admin:config", "admin:secrets"]}}, "createdAt": {"type": "integer"}, "expiresAt": {"type": "integer"}, "lastSeenAt": {"type": ["integer", "null"]}, "current": {"type": "boolean"}}},
+    "GatewayPair": {"type": "object", "required": ["code", "name"], "properties": {"code": {"type": "string", "pattern": "^[0-9]{6}$"}, "name": {"type": "string"}, "scopes": {"type": "array", "items": {"type": "string", "enum": ["read", "chat", "admin:config", "admin:secrets"]}}}},
+    "GatewayPairResult": {"type": "object", "required": ["replyTo", "ok"], "properties": {"replyTo": {"type": "string"}, "ok": {"type": "boolean"}, "token": {"type": "string", "description": "256-bit device token; sent once, stored hashed on the phone"}, "device": {"$ref": "#/definitions/GatewayDevice"}, "reason": {"type": "string", "enum": ["INVALID_CODE", "LOCKED", "PAIRING_NOT_OPEN", "DENIED", "PAIRING_FAILED", "PAIRING_IN_PROGRESS", "INVALID_SCOPES"]}, "attemptsLeft": {"type": "integer"}, "retryAfterMs": {"type": "integer"}}},
+    "GatewayStatus": {"type": "object", "required": ["replyTo", "appVersion", "runtime", "remote"], "properties": {"replyTo": {"type": "string"}, "appVersion": {"type": "string"}, "runtime": {"type": "string"}, "remote": {"type": "object", "properties": {"enabled": {"type": "boolean"}, "mode": {"type": "string", "enum": ["usb", "wifi"]}, "bind": {"type": "string"}, "port": {"type": "integer"}, "expiresAt": {"type": "integer"}}}, "device": {"$ref": "#/definitions/GatewayDevice"}, "sessions": {"type": "integer"}}},
+    "GatewayUnpair": {"type": "object", "properties": {"deviceId": {"type": "string", "description": "omit to unpair the calling computer; another device needs admin:config"}}},
+    "GatewaySecretsSet": {"type": "object", "required": ["provider", "value"], "description": "Write-only provider key: owner confirms on the phone, the runtime validates it (keys.test save=true), then Android Keystore custody. The value is never echoed.", "properties": {"provider": {"type": "string", "enum": ["opencode", "kilo", "gemini", "nvidia", "groq", "openrouter"]}, "value": {"type": "string", "maxLength": 4096}}},
+    "GatewaySecretsSetResult": {"type": "object", "required": ["replyTo", "ok", "provider"], "properties": {"replyTo": {"type": "string"}, "ok": {"type": "boolean"}, "provider": {"type": "string"}, "saved": {"type": "boolean"}, "reason": {"type": "string", "enum": ["DENIED", "VALIDATION_FAILED", "SECURE_STORAGE_FAILED", "UNSUPPORTED_PROVIDER", "INVALID_KEY", "BUSY", "TIMEOUT", "RUNTIME_DISCONNECTED"]}, "message": {"type": "string"}}},
+    "GatewayProvidersRemove": {"type": "object", "required": ["provider"], "properties": {"provider": {"type": "string"}}},
+    "GatewayForbidden": {"type": "object", "required": ["replyTo", "requestType", "reason", "message"], "description": "Frame type error.forbidden: the request was not forwarded.", "properties": {"replyTo": {"type": "string"}, "requestType": {"type": "string"}, "reason": {"type": "string", "enum": ["MISSING_SCOPE", "UNKNOWN_FRAME", "NOT_PAIRED", "USE_SECRETS_SET", "FORBIDDEN_FIELD"]}, "requiredScope": {"type": "string"}, "message": {"type": "string"}}},
+    "GatewayError": {"type": "object", "required": ["code", "reason", "message", "retryable"], "description": "Frame type error from the gateway: 4010 UNAUTHORIZED/TOKEN_REVOKED (then close 4001), 4130 FRAME_TOO_LARGE, 4290 QUEUE_FULL, 5030 RUNTIME_UNAVAILABLE, 5031 RUNTIME_DISCONNECTED.", "properties": {"code": {"type": "integer"}, "reason": {"type": "string"}, "message": {"type": "string"}, "retryable": {"type": "boolean"}, "replyTo": {"type": "string"}}}
+  }
+}

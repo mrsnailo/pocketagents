@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Field Notes Supply — Notebooks</title>
+<style>
+  body { font: 16px/1.4 sans-serif; margin: 0; }
+  header, main, footer { padding: 12px; }
+  nav a { margin-right: 12px; }
+  .card { border: 1px solid #ccc; padding: 8px; margin: 8px 0; }
+  .hidden { display: none; }
+  .tile { cursor: pointer; padding: 8px; background: #eee; }
+</style>
+</head>
+<body>
+<header>
+  <a href="/" aria-label="Field Notes Supply home">FNS</a>
+  <nav aria-label="Primary">
+    <a href="/notebooks">Notebooks</a>
+    <a href="/pens">Pens</a>
+    <a href="/sale">Sale</a>
+    <a href="/cart" id="cart-link">Cart (0)</a>
+  </nav>
+  <form role="search" action="/search">
+    <input type="search" name="q" placeholder="Search products">
+    <button type="submit">Search</button>
+  </form>
+</header>
+<main>
+  <h1>Notebooks</h1>
+  <p>Every notebook is stitched by hand in small batches. Read about <a href="/about/paper">the paper we use</a>
+  and our <a href="/about/returns">30-day returns policy</a> before you order; orders above $40 ship free.</p>
+  <div role="status" id="status" class="hidden"></div>
+  <h2>Popular this week</h2>
+  <ul>
+    <li class="card">
+      <h3><a href="/p/pocket-dot">Pocket Dot Grid</a></h3>
+      <span>48 pages · A6</span> <strong>$9.00</strong>
+      <button type="button" data-add="Pocket Dot Grid">Add to cart</button>
+    </li>
+    <li class="card">
+      <h3><a href="/p/field-ruled">Field Ruled</a></h3>
+      <span>64 pages · A5</span> <strong>$12.50</strong>
+      <button type="button" data-add="Field Ruled">Add to cart</button>
+    </li>
+    <li class="card">
+      <h3><a href="/p/studio-blank">Studio Blank</a></h3>
+      <span>120 pages · B5</span> <strong>$18.00</strong>
+      <button type="button" disabled>Sold out</button>
+    </li>
+  </ul>
+  <div class="tile" id="gift-tile">Build a gift set</div>
+  <h2>Shipping rates</h2>
+  <table>
+    <caption>Rates by region</caption>
+    <tr><th>Region</th><th>Standard</th><th>Express</th></tr>
+    <tr><td>Domestic</td><td>$4.00</td><td>$9.00</td></tr>
+    <tr><td>Europe</td><td>$11.00</td><td>$24.00</td></tr>
+    <tr><td>Rest of world</td><td>$15.00</td><td><a href="/shipping/quote">Get a quote</a></td></tr>
+  </table>
+  <h2>Newsletter</h2>
+  <form action="/newsletter" method="post" aria-label="Newsletter">
+    <label for="email">Email address</label>
+    <input id="email" type="email" name="email" value="">
+    <label><input type="checkbox" name="weekly" checked> Weekly digest</label>
+    <label for="topic">Topic</label>
+    <select id="topic" name="topic"><option>New products</option><option>Sales</option><option>Workshops</option></select>
+    <button type="submit">Subscribe</button>
+  </form>
+</main>
+<footer>
+  <a href="/privacy">Privacy</a>
+  <a href="/terms">Terms</a>
+  <a href="https://social.example.org/fieldnotes">Follow us</a>
+  <p>© 2026 Field Notes Supply. All prices in USD.</p>
+</footer>
+<dialog id="added" aria-label="Added to cart">
+  <p id="added-text"></p>
+  <button type="button" id="keep">Keep shopping</button>
+  <a href="/cart">View cart</a>
+</dialog>
+<script>
+  // What tapping the first "Add to cart" does; the fixture generator calls it between two snapshots.
+  window.__mutate = function () {
+    document.getElementById('cart-link').textContent = 'Cart (1)';
+    var status = document.getElementById('status');
+    status.textContent = 'Pocket Dot Grid was added to your cart.';
+    status.className = '';
+    document.getElementById('added-text').textContent = 'Pocket Dot Grid is in your cart.';
+    document.getElementById('added').showModal();
+  };
+</script>
+</body>
+</html>

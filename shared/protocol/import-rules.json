@@ -1,0 +1,31 @@
+{
+  "$comment": "What a project import carries (R1b). One source of truth for `pa project import` (cli, shared/validation/import-rules.ts), the phone's own import from storage (android ui/projects/transfer/ImportRules.kt) and the runtime's file limits (runtime/src/projects/files.ts). Each side is checked against this file by a test. A pattern without `/` matches a file or folder of that name at any depth; `*` matches within one name; `?` one character.",
+  "version": 1,
+  "excludes": [".git", "node_modules", ".DS_Store", "Thumbs.db", ".env", ".env.*", "__pycache__", ".venv"],
+  "chunkBytes": 524288,
+  "maxFileBytes": 52428800,
+  "maxFiles": 20000,
+  "defaultMaxTotalBytes": 209715200,
+  "cases": [
+    { "path": "README.md", "excluded": false },
+    { "path": "src/main.kt", "excluded": false },
+    { "path": ".git", "excluded": true },
+    { "path": ".git/config", "excluded": true },
+    { "path": "vendor/lib/.git/HEAD", "excluded": true },
+    { "path": ".gitignore", "excluded": false },
+    { "path": ".github/workflows/ci.yml", "excluded": false },
+    { "path": "node_modules/left-pad/index.js", "excluded": true },
+    { "path": "web/node_modules", "excluded": true },
+    { "path": "node_modules.txt", "excluded": false },
+    { "path": ".env", "excluded": true },
+    { "path": ".env.local", "excluded": true },
+    { "path": "api/.env.production", "excluded": true },
+    { "path": ".envrc", "excluded": false },
+    { "path": "env.example", "excluded": false },
+    { "path": "docs/.DS_Store", "excluded": true },
+    { "path": "img/Thumbs.db", "excluded": true },
+    { "path": "pkg/__pycache__/a.pyc", "excluded": true },
+    { "path": ".venv/bin/python", "excluded": true },
+    { "path": "venv/bin/python", "excluded": false }
+  ]
+}

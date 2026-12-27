@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- R4 quick-task widget. Home-screen widgets render through RemoteViews, which needs a layout
+     resource; this is the only XML layout in the app (Glance would bring WorkManager and
+     Room along for one button). -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/quick_task_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_quick_task_bg"
+    android:contentDescription="@string/quick_task_widget_description"
+    android:gravity="center_vertical"
+    android:minHeight="48dp"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp">
+
+    <ImageView
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ms_edit_square"
+        android:tint="@color/widget_on_container" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="12dp"
+        android:text="@string/quick_task_widget_label"
+        android:textColor="@color/widget_on_container"
+        android:textSize="16sp" />
+</LinearLayout>

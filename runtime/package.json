@@ -1,0 +1,26 @@
+{
+  "name": "@pocket-agents/runtime",
+  "version": "0.11.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --platform=node --target=node24 --format=esm --banner:js=\"import { createRequire } from 'node:module'; const require = createRequire(import.meta.url);\" --outfile=dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "node --import tsx --test 'test/**/*.test.ts'",
+    "test:unit": "node --import tsx --test 'test/unit/**/*.test.ts'",
+    "test:integration": "node --import tsx --test 'test/integration/**/*.test.ts'",
+    "test:coverage": "node --import tsx --test --experimental-test-coverage 'test/**/*.test.ts'",
+    "model-groups": "tsx src/index.ts config model-groups"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.5.0",
+    "esbuild": "^0.24.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

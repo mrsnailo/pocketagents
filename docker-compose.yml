@@ -1,0 +1,30 @@
+services:
+  pocket-agents-runtime:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: pocket-agents-runtime
+    # Host networking: binds runtime loopback (127.0.0.1:5050) directly to host loopback
+    # with zero external exposure per AGENTS.md rule 2.
+    network_mode: "host"
+    volumes:
+      - ./data:/data
+    environment:
+      # Token authentication for the loopback WebSocket bridge (required)
+      - POCKET_AGENTS_TOKEN=${BRIDGE_TOKEN:-${POCKET_AGENTS_TOKEN}}
+      - BRIDGE_TOKEN=${BRIDGE_TOKEN:-${POCKET_AGENTS_TOKEN}}
+      # Host adapter selection: node (cloud) vs android (on-device)
+      - HOST=node
+      # Loopback WebSocket port (default 5050)
+      - PORT=5050
+      - BRIDGE_PORT=5050
+      - BRIDGE_HOST=127.0.0.1
+      - DATA_DIR=/data
+      - NODE_ENV=production
+    healthcheck:
+      test: ["CMD", "node", "--input-type=module", "-e", "import net from 'node:net'; const s = net.connect(5050, '127.0.0.1'); let done = false; s.once('connect', () => { done = true; s.end(); process.exit(0); }); s.once('error', () => process.exit(1)); setTimeout(() => { if (!done) process.exit(1); }, 2500);"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    user: "1000:1000"

@@ -1,0 +1,7 @@
+# Throwaway test fixtures only. These protect nothing and sign nothing.
+[allowlist]
+paths = [
+  '''android/app/src/test/resources/admin/test-gateway-key\.pem''',
+  '''cli/test/fixtures/gateway-key\.pem''',
+  '''cli/test/fixtures/other-key\.pem''',
+]

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morning Brief</title>
+<style>
+  body { font: 16px/1.4 sans-serif; margin: 0; padding: 12px; }
+  #consent { position: fixed; inset: 0; background: rgba(0, 0, 0, .6); }
+  #consent .box { background: #fff; margin: 40px 16px; padding: 16px; }
+  .ghost { pointer-events: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Morning Brief</h1>
+  <a href="/story/harbour-bridge">Harbour bridge reopens after repairs</a>
+  <p>The crossing closed in March. <a href="/story/harbour-bridge#timeline">See the timeline</a> of the works and what changes for cyclists from Monday.</p>
+  <button type="button" id="more">Load more stories</button>
+  <a class="ghost" href="/preview/tomorrow">Tomorrow's edition</a>
+</main>
+<div id="consent" role="dialog" aria-modal="true" aria-label="Cookie choices">
+  <div class="box">
+    <h2>We value your privacy</h2>
+    <p>We use cookies to measure readership.</p>
+    <button type="button" id="accept">Accept all</button>
+    <button type="button" id="reject">Reject all</button>
+  </div>
+</div>
+<script>
+  // What tapping "Reject all" does.
+  window.__mutate = function () { document.getElementById('consent').remove(); };
+</script>
+</body>
+</html>

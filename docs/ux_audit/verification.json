@@ -1,0 +1,742 @@
+[
+  {
+    "screenshot": "01_chat_screen.png",
+    "active": "CHAT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "02_home_screen.png",
+    "active": "HOME",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "03_asks_screen.png",
+    "active": "ASKS",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "04_memory_screen.png",
+    "active": "MEMORY",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "06_back_to_chat.png",
+    "active": "CHAT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "05_agent_screen.png",
+    "active": "AGENT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": true
+      }
+    ]
+  },
+  {
+    "screenshot": "07_agent_controls.png",
+    "active": "AGENT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": true
+      }
+    ]
+  },
+  {
+    "check": "Android Back: Agent \u2192 Chat",
+    "passed": true
+  },
+  {
+    "screenshot": "08_large_font.png",
+    "active": "CHAT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "09_large_font_agent.png",
+    "active": "AGENT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": true
+      }
+    ]
+  },
+  {
+    "screenshot": "10_keyboard.png",
+    "active": "CHAT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "check": "Chat agent identity button opens Agent",
+    "passed": true
+  },
+  {
+    "screenshot": "11_health.png",
+    "active": "HOME",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "check": "Health details \u2192 Back \u2192 Home \u2192 Back \u2192 Chat",
+    "passed": true
+  },
+  {
+    "screenshot": "12_prototype_size.png",
+    "active": "CHAT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          811,
+          89,
+          859
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          89,
+          811,
+          167,
+          859
+        ],
+        "selected": true
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          167,
+          811,
+          245,
+          859
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          245,
+          811,
+          323,
+          859
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          323,
+          811,
+          401,
+          859
+        ],
+        "selected": false
+      }
+    ]
+  },
+  {
+    "screenshot": "13_agent_back_to_chat.png",
+    "active": "CHAT",
+    "tabs": [
+      {
+        "label": "HOME",
+        "bounds": [
+          11,
+          559,
+          70,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "CHAT",
+        "bounds": [
+          70,
+          559,
+          129,
+          607
+        ],
+        "selected": true
+      },
+      {
+        "label": "ASKS",
+        "bounds": [
+          129,
+          559,
+          189,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "MEMORY",
+        "bounds": [
+          189,
+          559,
+          249,
+          607
+        ],
+        "selected": false
+      },
+      {
+        "label": "AGENT",
+        "bounds": [
+          249,
+          559,
+          309,
+          607
+        ],
+        "selected": false
+      }
+    ]
+  }
+]
